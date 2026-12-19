@@ -1,0 +1,31 @@
+{
+ "name": "impact",
+ "first": null,
+ "events": [
+  37,
+  38,
+  39,
+  42,
+  43,
+  44,
+  48,
+  49,
+  50,
+  55
+ ],
+ "proof": {
+  "denominator": 131072,
+  "normalscale": 262144,
+  "disjoint": 25615,
+  "tests": 2459040,
+  "proposals": 2545071,
+  "fallback": 46,
+  "unknown": 0,
+  "gap": 8.255201363762312e-07
+ },
+ "unresolved": [],
+ "error": 1.9264765149462626e-05,
+ "loss": 0.004054379418833417,
+ "input": 80.9639578144212,
+ "step": 0.0125
+}

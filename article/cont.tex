@@ -1,0 +1,106 @@
+\documentclass[journal]{IEEEtran}
+\usepackage[cmex10]{amsmath}
+\usepackage{amssymb,amsthm,bm,graphicx,booktabs}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\renewcommand{\rmdefault}{lmr}
+\renewcommand{\sfdefault}{lmss}
+\renewcommand{\ttdefault}{lmtt}
+\hypersetup{pdftitle={Contact from Transported Exterior Moments},
+ pdfauthor={Anonymous},pdfsubject={Continual Observable Node Transport for thin surfaces},
+ pdfkeywords={CONT, thin shells, Plucker coordinates, transport, nonpenetration, impulse, projection}}
+\emergencystretch=1.2em
+\linespread{0.975}
+\setlength{\abovedisplayskip}{6pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{6pt plus 2pt minus 2pt}
+\setlength{\abovedisplayshortskip}{2pt plus 1pt}
+\setlength{\belowdisplayshortskip}{4pt plus 2pt minus 1pt}
+\raggedbottom
+\interdisplaylinepenalty=2500
+\allowdisplaybreaks[1]
+\newtheorem{thm}{Theorem}
+\newtheorem{lemma}[thm]{Lemma}
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{cor}[thm]{Corollary}
+\theoremstyle{definition}
+\newtheorem{defn}[thm]{Definition}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\T}{\mathsf T}
+\newcommand{\E}{\mathbb E}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\var}{\operatorname{Var}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\range}{\operatorname{ran}}
+\newcommand{\cof}{\operatorname{cof}}
+\newcommand{\dif}{\,\mathrm d}
+\newcommand{\link}[2]{\href{#1}{#2}}
+\newcommand{\grad}{\nabla}
+\newcommand{\sat}{\operatorname{sat}}
+\newcommand{\adj}{\operatorname{adj}}
+\newcommand{\sym}{\operatorname{sym}}
+\newcommand{\pos}[1]{[#1]_+}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\M}{\mathcal M}
+\newcommand{\Si}{\mathcal S}
+\newcommand{\A}{\mathcal A}
+\newcommand{\V}{\mathcal V}
+\newcommand{\U}{\mathcal U}
+\newcommand{\D}{\mathcal D}
+\newcommand{\X}{\mathcal X}
+\setlength{\textfloatsep}{9pt plus 2pt minus 2pt}
+\setlength{\floatsep}{7pt plus 2pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\renewcommand{\arraystretch}{1.11}
+\renewcommand\proofname{Proof}
+\hyphenation{bary-cen-tric tri-an-gu-la-tion inter-po-lant}
+\title{Contact from Transported Exterior Moments}
+\author{Continual Observable Node Transport\quad$\cdot$\quad Technical preprint\quad$\cdot$\quad December 2026}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+When the two arms of a folded sheet approach one another, the
+velocity averaged across the fold may be zero. A pressure law
+based on that average has lost the motion it ought to oppose.
+We ask which sums still carry enough information to return an
+impulse to the sheet. We give an example in which the required
+sum is a quadratic form on lines. Its variation assigns forces
+to the material endpoints even though the sum retains no record
+of which lines met. The static form requires twenty real
+measurements. Fourteen suffice for its translational part, and
+eighteen more carry the change of its axis through a linear
+flight. We use these quantities to advance a triangulated sheet
+and derive a bound on the work of the impulse in a nonlinear
+elastic material. The limit of the construction is especially
+instructive. An independent geometric test certified the motion
+of all 384 panel strikes and 123 of 128 folded or rolled strips.
+The other five strips pierced. We give a separate sufficient
+test for separation and show why a mechanical energy bound can
+hold through a missed crossing.
+\end{abstract}
+\begin{IEEEkeywords}
+thin shells, exterior algebra, moment methods, geometric integration,
+contact mechanics, incremental motion
+\end{IEEEkeywords}
+\input{introduction}
+\input{current}
+\input{transport}
+\input{sampling}
+\input{pressure}
+\input{return}
+\input{energy}
+\input{certificate}
+\input{stackrows}
+\input{costrows}
+\input{experiments}
+\input{limits}
+\appendices
+\input{implementation}
+\input{audit}
+\input{differential}
+\input{references}
+\end{document}

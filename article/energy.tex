@@ -1,0 +1,147 @@
+\section{A finite pulse in a nonlinear shell}
+\label{sec:energy}
+
+For a freely translating pair the preceding calculation closes
+the account. An elastic sheet can also store work. Moving the
+point of application to the position required by its clock may
+stretch a triangle. The term $-D^*a$ in~\eqref{eq:conjugate}
+pays the \emph{first} variation of this work. To take a finite
+step we still need a price for the remainder.
+
+\subsection{Surface model}
+On face $f$ let $F_f=(u,v)$ be the current edge matrix times the
+inverse reference edge matrix in an orthonormal material frame.
+Let $n=u\times v$, $J_f=\norm n$ and $A_f^0$ be the reference
+area. Write $d_i^F$ for the number of faces incident on vertex $i$
+and $\bar n_i$ for their unweighted mean. Use the energy
+\begin{align}
+ U={}&\sum_f A_f^0\left[\tfrac\mu2
+  (\norm{F_f}_F^2-2)-\mu\log J_f
+       +\tfrac K2(J_f-1)^2\right]\nonumber\\
+ &+\tfrac b2\sum_{i,f\ni i}\frac{\norm{n_f-\bar n_i}^2}{d_i^F}.
+ \label{eq:shell}
+\end{align}
+We take $\mu,K,b\ge0$ and $J_f>0$. The last term uses area
+vectors, so its response includes variation of area. It is a
+discrete bending regularizer with zero preferred variation.
+This model is isotropic. It has no calibrated weave friction or
+directional tensile law.
+
+For a displacement $\xi$ the edge matrix is affine in scale $s$.
+Suppressing $f$, write
+\begin{align}
+ F(s)&=F+sH,\qquad H=(a,b'),\\
+ n(s)&=n_0+s n_1+s^2 n_2,\\
+ n_1&=a\times v+u\times b',\qquad n_2=a\times b'.
+\end{align}
+In particular, evaluating the gradient uses only face operations
+and sums over material incidence. The derivative of the mean in
+the bending term cancels against the summed residual.
+
+\subsection{A computable upper bound}
+The delicate term is the logarithm. A bound on its curvature
+requires a positive lower bound on area. We first choose an
+interval over which no face can lose half its area, then bound
+the cost of a displacement throughout that interval. A single
+evaluation of the material coefficients supplies both estimates.
+
+\begin{lemma}[Quadratic upper bound]
+\label{lem:majorant}
+For each face let $J=\norm{n_0}$, $p=n_0\cdot n_1/J$,
+$q=n_0\cdot n_2/J$ and $l=\pos{-p}+\pos{-q}$. With ratios for
+$l=0$ interpreted as $+\infty$, set
+\begin{equation}
+ L=\min\left(1,\min_f\frac{J_f}{2l_f}\right).
+\end{equation}
+For $0\le s\le L$, define face constants
+\begin{align}
+ j_- &= J-L l,\qquad W=\norm{n_1}+L\norm{n_2},\nonumber\\
+ q_+ &=q+W^2/(2J),\\
+ b_J&=\min\{W,|p|+L\max(|q|,|q_+|)\}.\nonumber
+\end{align}
+Put $g=K(J-1)-\mu/J$ and
+\begin{equation}
+ k_f=\mu\norm H_F^2+2\max(gq,g q_+)
+                 +(K+\mu/j_-^2)b_J^2 .
+\end{equation}
+Let $r_{ik,f}=n_{k,f}-\bar n_{k,i}$ use the same incident averages
+as in~\eqref{eq:shell}. Define
+\begin{align}
+ k_b&=b\sum_{i,f\ni i}\frac{2\ip{r_{i0,f}}{r_{i2,f}}+
+ (\norm{r_{i1,f}}+L\norm{r_{i2,f}})^2}{d_i^F},\\
+ \kappa&=\pos{\sum_f A_f^0 k_f+k_b}.
+\end{align}
+Then $J_f(s)\ge J_f/2$ and
+\begin{equation}
+ U(x+s\xi)\le U(x)+s\,U'(x)[\xi]+\tfrac12s^2\kappa .
+ \label{eq:major}
+\end{equation}
+\end{lemma}
+\begin{proof}
+Projection onto $n_0/J$ lower bounds the norm. Concavity of the
+square root applied to $\norm{n(s)}^2$ gives the other side,
+\[
+ J+sp+s^2q\le J(s)\le J+sp+s^2q_+ .
+\]
+Thus $J(s)\ge j_-\ge J/2$. The two inequalities and the reverse
+triangle inequality imply $|J(s)-J|\le s b_J$.
+The scalar function $-\mu\log J+K(J-1)^2/2$ has derivative $g$
+and second derivative bounded by $K+\mu/j_-^2$ along the segment.
+The two choices in $\max(gq,gq_+)$ account for the sign of $g$.
+Taylor's inequality and expansion of the squared Frobenius norm
+give $k_f$. Incident averaging is linear. Expanding each squared
+normal residual and bounding $\norm{r_{i1,f}+s r_{i2,f}}$ by
+the triangle inequality gives $k_b$. Summation and replacement of
+a negative bound by zero prove~\eqref{eq:major}.
+\end{proof}
+
+\begin{thm}[Passive pulse]
+\label{thm:energy}
+Use $\xi=D j$ in Lemma~\ref{lem:majorant}. For $j\ne0$ choose
+\begin{equation}
+ \alpha=\min\left(L,\frac{\norm j_{\V}^2}
+                         {\norm j_{\V}^2+\kappa}\right).
+ \label{eq:scale}
+\end{equation}
+For $\mathcal H(x,v)=U(x)+\norm v_{\V}^2/2$ and
+$\ell=-\ip{v_c}{j}_{\V}-\norm j_{\V}^2/2$ the pulse satisfies
+\begin{equation}
+ \mathcal H(x+\alpha\xi,v+\alpha j)-\mathcal H(x,v)
+       \le -\alpha\ell\le0.
+ \label{eq:loss}
+\end{equation}
+When $j=0$ take the identity.
+\end{thm}
+\begin{proof}
+The linear term of the energy increment is
+$\ip{v}{j}_\V-\ip{a}{D j}_\V=\ip{v_c}{j}_\V$.
+Its quadratic upper term is $\alpha^2(\norm j_\V^2+\kappa)/2$,
+at most $\alpha\norm j_\V^2/2$ by~\eqref{eq:scale}.
+Now apply~\eqref{eq:work}.
+\end{proof}
+
+\subsection{Complete advance}
+Let $\Phi_t$ denote one velocity Verlet step on~\eqref{eq:shell}
+and let $\mathcal P_h$ denote the centered pressure pulse.
+The full map is
+\begin{equation}
+       \Phi_{h/2}\circ\mathcal P_h\circ\Phi_{h/2}.
+       \label{eq:whole}
+\end{equation}
+At the center $(x,v)$, generate the sole free continuation
+$x^0=x-hv/2$, $d=hv$. Reuse the acceleration already evaluated
+by the first half step. Compute the field and its return once.
+If the pulse changes the state, evaluate the new material force
+there. Complete the remaining half step. No search for the
+value of $\alpha$, pressure iteration or rejected step occurs.
+
+The internal force derived from~\eqref{eq:shell} is invariant under translation and
+equivariant under rotations. The associated internal forces sum
+to zero with zero net torque, so the smooth kicks and drifts also
+preserve total linear and angular momentum. Theorem~\ref{thm:energy}
+is an energy guarantee for $\mathcal P_h$. The explicit smooth
+advances have their own stability restriction and energy error
+as in other uses of Verlet integration~\cite{verlet}.
+A geometric test below examines the affine chord between consecutive
+output states. The quadrature stages of~\eqref{eq:whole} are internal
+states. The rendering interpolation is a separate choice.

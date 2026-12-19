@@ -1,0 +1,3 @@
+replay bytes 27059284
+4908 native calls, largest state difference 0, largest momentum error 1.82565635897e-13, largest positive loss-bound residual 6.39488462184e-14
+raster: 1024 stencils agree at 472746 samples

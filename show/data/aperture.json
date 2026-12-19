@@ -1,0 +1,20 @@
+{
+ "name": "aperture",
+ "first": null,
+ "events": [],
+ "proof": {
+  "denominator": 131072,
+  "normalscale": 262144,
+  "disjoint": 753,
+  "tests": 31626,
+  "proposals": 32046,
+  "fallback": 0,
+  "unknown": 0,
+  "gap": 0.07522355432109734
+ },
+ "unresolved": [],
+ "error": 1.199040866595169e-14,
+ "loss": 0.0,
+ "input": 1.361250000000025,
+ "step": 0.01
+}

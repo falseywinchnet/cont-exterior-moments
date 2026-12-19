@@ -1,0 +1,171 @@
+\section{Time as a transported variable}
+\label{sec:transport}
+
+Imagine first that only one point and one plane write to the
+register. Place the point at height $d_0>0$, let it end at signed
+height $d_1$, and translate the plane without turning it.
+The ratio $B/A$ is exactly $d_1/d_0$. Neither the area used to
+represent the plane nor the length unit affects this ratio.
+A clock for a finite clearance requires one more reading to
+restore the unit of length. The translation derivative supplies it.
+
+\subsection{Signed grades}
+Write $\delta>0$ for the desired normal clearance. For a sample set
+\begin{equation}
+  H=\frac12\sum_i\norm{G_i(0)},\qquad
+  \tau=\sat\left(\frac{A-\delta H}{A-B}\right),
+  \label{eq:clock}
+\end{equation}
+where $\sat(s)=\min(1,\max(0,s))$. The sum includes all emissions
+from both families, counting a line emission once with its doubled
+gradient. Here $\tau$ is used only where $A,H>0$,
+$B<A$ and $B\leq\delta H$. This last inequality is a test on
+a field coefficient. It has no output containing two material labels.
+
+\begin{prop}[Translation clock]
+\label{prop:clock}
+Suppose the two supports translate, $\nu>0$, and the only nonzero
+term is this incidence and possibly its transpose. An initial distance
+greater than $\delta$ reaches $\delta$ from the incident side during
+the step if and only if the support conditions hold. In that case
+$\tau$ is the first such time.
+\end{prop}
+\begin{proof}
+Choose the sign of the unit normal to give positive initial height
+$d_0$. With $c=1$ or $2$ for multiplicity, the signed residual is
+$\pm\nu d(s)$, $d(s)=(1-s)d_0+s d_1$. Thus
+\[
+ A=c\nu^2 d_0^2,\qquad B=c\nu^2 d_0 d_1,\qquad
+ H=c\nu^2d_0.
+\]
+Substitution proves the assertion, including an arrival precisely at
+the end of the step.
+\end{proof}
+
+Now let a third element write into the register. An element with
+zero initial residual contributes nothing to the product. An
+element with a large residual can obscure the first passage.
+Indeed $B<0$ implies that some signed residual has passed through
+zero, by continuity. The converse fails. For four parallel levels at heights
+$(0,1,2,3)$ ending at $(1,0,2,3)$ the unordered sum of squared
+initial differences is $20$ and the sum of products is $16$.
+Two levels have traded places while the total remains positive.
+Section~\ref{sec:sites} considers how to keep this motion visible
+by choosing the scale of a measurement.
+
+\subsection{An error bound for deformation}
+Even with only one incidence there is another source of error.
+A turning plane changes the height nonlinearly. The two readings
+are exact at the ends of a flight. What can the straight line
+between them tell us about the interior? A scalar residual on a
+moving face or two moving lines is a signed determinant of three
+relative vectors $b_k+t c_k$. Write it as
+$r(t)=r_0+t r_1+t^2r_2+t^3r_3$.
+
+\begin{lemma}[Secant defect]
+\label{lem:defect}
+Set $S_L(t)=(1-t)A+t B$ and
+$D=\sum_{ij}|r_{ij,0}|(|r_{ij,2}|+2|r_{ij,3}|)$.
+Then
+\begin{equation}
+ |S(t)-S_L(t)|\le t(1-t)D.
+ \label{eq:secant}
+\end{equation}
+If $A>B$ and $S(t_*)=\delta H$, the distance from $t_*\in[0,1]$
+to the clipped secant clock is at most $D/[4(A-B)]$.
+\end{lemma}
+\begin{proof}
+Subtract the secant from each cubic. The result is
+$-t(1-t)(r_2+(1+t)r_3)$. Multiply by the initial value and sum.
+The second claim follows from the constant slope of $S_L$ and
+nonexpansiveness of clipping onto $[0,1]$.
+\end{proof}
+
+By multilinearity, $|r_3|\le\prod_k\norm{c_k}$ and $|r_2|$ is at
+most the sum of the three products with two $\norm{c_k}$ factors
+and the remaining $\norm{b_k}$. With bounded velocities the
+absolute defect is second order in $h$. The clock can nevertheless
+be ill-conditioned as $A-B$ tends to zero. The bound is for the
+level of the polarized signal with $H$ held fixed. It is not a
+bound on the distance to a finite moving triangle. Neither the
+double sum defining $D$ nor an estimate of it is needed by the step.
+
+\subsection{Vector grades}
+A point can pass a line on either side. The signed scalar clock
+has no intrinsic meaning in this two-dimensional normal space,
+but the distance to the line still has a first minimum. We can
+locate that minimum in a space of translation covectors.
+
+In the lower grades let $D_i^t R_{ij}$ denote the derivative with
+respect to a common translation of primitive $i$, at time $t$.
+Let $r_i^a$ be the translation covector obtained by contracting
+$D_i^0 R$ with $R(a)$, including both occurrences for equal
+families. Thus $r_i^0=G_i(0)$. Put
+\begin{equation}
+ U(t)=(r_i^0+t(r_i^1-r_i^0))_i,\qquad
+ \rho=\frac{\delta H}{A}\norm{U(0)}.
+\end{equation}
+The entry time solves $\norm{U(t)}=\rho$ from the approaching
+side. With $W=U(1)-U(0)$, use
+\begin{align}
+ t_m&=-\ip{U(0)}{W}/\norm W^2,\\
+ t_-&=t_m-\sqrt{(\rho^2-\norm{U(0)+t_m W}^2)/\norm W^2}.
+ \label{eq:lower}
+\end{align}
+The operative conditions are positive $A,H$, $B<A$,
+$\ip{U(0)}{W}<0$, a nonnegative radicand and $t_-\leq1$.
+We use $\tau=\max(0,t_-)$. The final pullback pairs
+$(1-\tau)R(0)+\tau R(1)$ with the differential at $\tau$.
+The norm in~\eqref{eq:lower} is taken \emph{after} forming the
+residual vector. Forming a difference of two large squared lengths
+first loses accuracy in close grazing configurations.
+
+\begin{prop}
+For an isolated translating point--point or point--line incidence
+starting outside the clearance, with nonzero scale, the entry
+test is exact for the affine supports.
+\end{prop}
+\begin{proof}
+On the normal space the translation map is an isometry times $\nu$.
+If $z(t)$ is the relative displacement projected to that space, each
+side receives $\pm c\nu^2 z(t)$ at the corresponding endpoint.
+The two useful ratios are therefore
+\[
+ \frac{\norm{U(t)}}{\norm{U(0)}}=\frac{\norm{z(t)}}{\norm{z(0)}},
+ \qquad \frac H A = \frac1{\norm{z(0)}} .
+\]
+The claimed root gives the first meeting of the affine path
+with the clearance ball.
+\end{proof}
+
+\subsection{A cheaper transport and its limit}
+It is tempting to discard the second time sample. A linear
+extrapolation $A+S'(0)$ already gives the correct $B$ for
+translating supports. There is a less obvious economy. A first
+moment of the motion is enough to carry the point of application
+in this same experiment. Introduce the pressure-weighted drift
+\begin{equation}
+ \bar d=\frac{\sum_i\norm{G_i(0)}\,d_i^c}{2H},
+ \label{eq:carry}
+\end{equation}
+with $d_i^c$ the mean drift of the corners of primitive $i$.
+For two translating supports the forces have equal magnitude.
+Their relative slip seen from $i$ is exactly
+$2t(\bar d-d_i^c)$. In particular for a line the increment of
+$g_{i,b}$ is
+\[
+       4t\,W_i(0)\times(d_i^c-\bar d).
+\]
+This follows from $m_j(t)=m_j(0)+t d_j^c\times u_j$ in
+\eqref{eq:pullb}. The opposite endpoint receives the negative
+increment. For a plane let $(z,\zeta)=\sum_j R_{ij}(0)P_j(0)$.
+The differential at $b$ is $(c-a)\times(z-\zeta a)$.
+Adding $2t\zeta(\bar d-d_i^c)$ to the second factor carries
+the foot, with the analogous change at $c$ and balance at $a$.
+
+This version needs only a static field and a drift moment. Across
+several deforming patches, a pressure-weighted mean is no longer the
+relative slip of every contributor. A small change of the clock can
+also change the support of the response. We retain this version as
+a controlled comparison. Equations~\eqref{eq:exchange}--\eqref{eq:pullb}
+are used in the main engine.

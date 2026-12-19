@@ -1,0 +1,32 @@
+{
+ "name": "return",
+ "first": null,
+ "events": [
+  19,
+  20,
+  23,
+  25,
+  28,
+  29,
+  31,
+  37,
+  38,
+  39,
+  41
+ ],
+ "proof": {
+  "denominator": 131072,
+  "normalscale": 262144,
+  "disjoint": 3846,
+  "tests": 161532,
+  "proposals": 172085,
+  "fallback": 14,
+  "unknown": 0,
+  "gap": 9.442513865674191e-07
+ },
+ "unresolved": [],
+ "error": 0.00017444164623880987,
+ "loss": 0.024040096442671584,
+ "input": 6.090478414449059,
+ "step": 0.025
+}

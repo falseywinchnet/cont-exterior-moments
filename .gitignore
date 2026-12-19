@@ -1,0 +1,12 @@
+/build/
+/tmp/
+.DS_Store
+__pycache__/
+*.pyc
+*.aux
+*.out
+*.xdv
+/article/*.log
+/article/cont.pdf
+*.dSYM/
+*.so

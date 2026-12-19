@@ -1,0 +1,24 @@
+{
+ "name": "closing",
+ "first": null,
+ "events": [
+  34,
+  38,
+  41
+ ],
+ "proof": {
+  "denominator": 131072,
+  "normalscale": 262144,
+  "disjoint": 1176,
+  "tests": 49392,
+  "proposals": 49774,
+  "fallback": 6,
+  "unknown": 0,
+  "gap": 0.0004580728784124363
+ },
+ "unresolved": [],
+ "error": 0.0084297469567447,
+ "loss": 0.002953124011346822,
+ "input": 2.472255639536269,
+ "step": 0.025
+}

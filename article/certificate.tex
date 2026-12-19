@@ -1,0 +1,186 @@
+\section{Certifying a chord without pairing}
+\label{sec:cert}
+
+The pulse has now been paid for. Have the ends of the strip
+actually remained apart? The question changes the quantifier
+in the calculation. Net work is an integral over all the
+material. A single bad contributor, however small, can destroy
+an embedding. We give a separate instrument for this question.
+It reads the chord joining the reported poses and has no effect
+on the impulse.
+
+\subsection{A first-loss lemma}
+An embedding here is a one-to-one piecewise affine map of the
+entire triangular complex, including the closed faces.
+
+\begin{lemma}
+\label{lem:loss}
+Suppose an initially embedded finite pure triangular complex moves
+continuously, affinely on each material triangle. A first loss of
+injectivity requires a degenerate triangle, a vertex in a
+nonincident triangle or an intersection of two edges having no
+common vertex.
+\end{lemma}
+\begin{proof}
+Write a coincidence using the two sets of barycentric weights and
+cancel the minimum common mass at each shared vertex. If all the
+weight cancels the material points coincide. Otherwise normalization
+gives intersecting convex hulls of two disjoint subfaces. The set
+of times admitting such a coincidence is closed by finiteness and
+compactness. At its first member choose a minimal pair of supports.
+Its signed affine dependence has strictly positive coefficients on
+one support and strictly negative coefficients on the other.
+
+If the kernel of the matrix with columns $(x_i,1)$ on this union
+has dimension at least two, move the dependence along another
+kernel direction up to the first vanishing coefficient. It preserves
+both weak signs and cannot annihilate the entire dependence, a
+contradiction. Thus the union has at most five vertices. If it has
+five, the matrix has rank four. A nonzero minor gives a continuous
+local choice of the dependence with the same strict signs at earlier
+times, again a contradiction. With at most four vertices the only
+possibilities are point--point, point--edge, point--face and
+edge--edge. Extend the second support in the first two cases to
+an incident face. If that face contains the first point as a
+vertex it has degenerated. Otherwise there is a nonincident
+vertex--face event.
+\end{proof}
+
+\subsection{A nine-scalar test}
+First consider a single projection onto a line. A query and
+a source occupy closed intervals. The two relative orders give
+the same sign to the product of their crossed endpoint differences.
+This allows us to ask whether \emph{all} the intervals miss the
+query without learning their order.
+
+Use an auxiliary lattice covering the two endpoint poses of the
+chord. A feature emits to cells intersecting an enclosure of its
+swept hull. The enclosure must contain every material point during
+the chord. For direction $d$ at one cell, let $[a,b]$ enclose the
+projected positions of the querying feature within the cell and
+$[l_j,r_j]$ those of the opposite family. The scalar
+\begin{equation}
+              z_j=(a-r_j)(b-l_j)
+\end{equation}
+is positive exactly when the closed intervals are strictly
+separated. Deposit
+\begin{equation}
+     T_{pq}=\sum_j l_j^p r_j^q,\qquad 0\le p,q\le2 .
+     \label{eq:nine}
+\end{equation}
+The sum includes all emissions. For each material vertex maintain
+the same nine moments restricted to its incident emissions at
+this cell. A querying vertex subtracts its own incident sum.
+An edge subtracts both endpoint sums and adds its own contribution
+once, since it was subtracted twice. This formula uses a simple
+edge set. It requires only the given indices. Denote the resulting
+moments again by $T$ and let
+\begin{align}
+ N&=T_{00},\qquad S=abN-aT_{10}-bT_{01}+T_{11},\\
+ Q&=(b^2,-2b,1)\,T\,(a^2,-2a,1)^\T .
+\end{align}
+Then $S=\sum z_j$ and $Q=\sum z_j^2$.
+
+\begin{thm}[A strict interval certificate]
+\label{thm:cert}
+Let the initial state be embedded. Suppose no triangle degenerates.
+If for every queried vertex and edge at every cell there exists
+a tested direction for which
+\begin{equation}
+  N=0\quad\text{or}\quad S>0\ \text{ and }\ S^2>(N-1)Q ,
+  \label{eq:certificate}
+\end{equation}
+the whole chord is embedded. The factor $N-1$ is sharp for
+arbitrary lists given only their first two power sums.
+\end{thm}
+\begin{proof}
+If one $z_j\leq0$ and $S>0$, the sum of the others is at least
+$S$. Cauchy--Schwarz gives $S^2\le(N-1)Q$. Equality is possible
+for one zero and $N-1$ equal positives. Conversely, the proposed
+strict test therefore separates the query from all disjoint
+sources in the cell. At an intersection the common point would
+lie in at least one cell with overlapping projections on every
+axis. Lemma~\ref{lem:loss} excludes first loss.
+\end{proof}
+
+This is a one-sided result. A single positive contributor with
+much larger magnitude than the others can defeat the moment
+inequality. An unsuccessful certificate gives no evidence by
+itself for penetration.
+
+\subsection{Local support instead of full spans}
+For a swept hull $P$ and a cell $C$, let $h_P$ be the support
+function. For every $w$,
+\begin{equation}
+ h_{P\cap C}(d)\le h_P(w)+h_C(d-w).
+ \label{eq:support}
+\end{equation}
+Indeed $d\cdot x=w\cdot x+(d-w)\cdot x$ at any common point.
+Take the smaller of the bounds from $w=d$ and the projection
+of $d$ onto the normal space of the midpoint simplex, rounded to
+an integer direction. Use $-d$ for the lower bound. Any
+rounding of the proposal is permitted if the same integer $w$
+is used in both terms. If the intersection is empty any interval
+including an empty one is a valid enclosure. A real common point
+always belongs to both proposed intervals.
+
+We propose a dominant face normal and a least represented edge
+direction by sums of unit dyads at each cell, followed by the
+three coordinate axes. The choice uses ordinary floating arithmetic.
+Acceptance uses only integer inequalities, as described in
+Appendix~\ref{app:audit}. A smooth normal field can separate
+tilted layers where no coordinate axis separates the full
+triangles. Equation~\eqref{eq:support} also applies to parallel
+segments, whose oriented volume gives no such information.
+
+The certificate can be removed with no change to the advance.
+A single certified chord has a hypothesis on its starting pose.
+A sequence certified from a known embedding gives an induction
+only up to the first unknown. We report both the number of local
+tests and the number of whole trajectories for which this
+induction closes.
+
+\subsection{A polynomial extension}
+There is another way to see the constant in~\eqref{eq:certificate}.
+Take a real polynomial $p$ with $p(0)=1$ and $p(z)\geq1$ on
+$z\leq0$. If
+\begin{equation}
+               \sum_j p(z_j)^2<1 ,
+               \label{eq:christoffel}
+\end{equation}
+all the $z_j$ are positive. The minimum over affine
+$p(z)=1-cz$ with $c\ge0$ gives $c=S/Q$ when $S>0$ and
+recovers~\eqref{eq:certificate}. The higher order version is a
+finite moment problem with an evaluation constraint, related to
+the empirical Christoffel function~\cite{moment}.
+
+\begin{prop}
+\label{prop:polynomial}
+For degree $k$, $(2k+1)^2$ additive endpoint moments suffice to
+test~\eqref{eq:christoffel} for any polynomial of that degree.
+Testing the stationary polynomials of degrees $1$ to $k$ and keeping
+those with alternating coefficients certifies any positive list
+with at most $k$ distinct values, in exact arithmetic.
+\end{prop}
+\begin{proof}
+The $j$-th power of $(a-r)(b-l)$ has degree at most $j$ in
+each of $l,r$. The moments through order $2k$ therefore suffice.
+Write $p(z)=1-\sum_{i=1}^k c_i z^i$. For $m_j=\sum_s z_s^j$
+the stationary equation is
+\begin{equation}
+       (m_{i+j})_{i,j=1}^k c=(m_i)_{i=1}^k .
+\end{equation}
+Alternating coefficients starting with the positive constant
+make $p(-x)\ge1$ for $x\ge0$. For exactly $r\leq k$ distinct
+positive values the degree-$r$ Gram matrix is nonsingular by the
+Vandermonde determinant. The polynomial
+$\prod_{\lambda\ \mathrm{distinct}}(1-z/\lambda)$ has objective
+zero and alternating coefficients. It is therefore the unique
+stationary polynomial of degree at most $r$.
+\end{proof}
+
+The product in this proof is never constructed. The implementation
+uses integer minors of order at most three and rejects a singular
+stationary system at its stated order. The result is sensitive to
+distinct \emph{projected separations} and does not presume a limit
+on the number of material sheets.

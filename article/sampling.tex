@@ -1,0 +1,153 @@
+\section{Acquiring the field}
+\label{sec:sites}
+
+\subsection{A stencil determined by the motion}
+So far a register has stood for an unspecified region of space.
+Giving every primitive access to a single register would satisfy
+the algebra and lose the four-level passage of
+Section~\ref{sec:transport}. At the other extreme a very fine
+unpadded lattice can miss a passage between sample times. We need a rule by
+which two approaching pieces write at a common address, even
+when neither knows the motion of the other.
+
+Work first in any orthonormal frame. Let
+$y_i=x_i^0+d_i/2$ and, in coordinate $k$, set
+\begin{equation}
+ R_k=\delta+\tfrac12(\max_i d_{ik}-\min_i d_{ik}).
+ \label{eq:motionpad}
+\end{equation}
+For a vector $w\geq0$ let $B(w)=\prod_k[-w_k,w_k]$.
+Use a rectangular lattice with pitch vector $p$. A simplex with
+midpoint image $F$ emits to centers in
+\begin{equation}
+        F+B(p/2+\alpha R).
+ \label{eq:emit}
+\end{equation}
+Symmetric grades take $\alpha=1/2$. For point--line and
+point--plane the point emits once to its own half-open cell and
+the other feature takes $\alpha=1$. We use the oriented free rim
+in the point--line term. For the line--line term all unique material
+edges contribute. The field is bounded by the rectangular range of
+cells containing midpoint vertices, with a prescribed fractional phase.
+
+\begin{lemma}[Coverage]
+\label{lem:coverage}
+If points on the two moving simplices come within $\delta$ at a
+common time during an affine flight, their supports in~\eqref{eq:emit}
+share a sample in the corresponding grade.
+\end{lemma}
+\begin{proof}
+Freeze the two barycentric coordinates at the approach. Their
+drifts are convex combinations of the nodal drifts. Translating
+to the midpoint changes their relative coordinate $k$ by at most
+half the range in~\eqref{eq:motionpad}, so their midpoint images
+differ by at most $R_k$. For equal padding take the cell containing
+the average of the images. For the point grade take the cell of
+the point. The half-cell width in~\eqref{eq:emit} covers the
+offset to the chosen center. Both choices lie in the prescribed
+range by convexity.
+\end{proof}
+
+The padding pays for the range of relative travel. A common
+translation, however large, costs nothing in this range.
+Coverage settles one question. A third contribution at the same
+address can still mask the first two.
+
+The cost of acquiring this common address can be seen directly. For a segment or triangle the box sum is a convex
+polytope. Its support values in direction $d$ are
+\[
+ \max_{v\in F}d^\T v+\sum_k |d_k|(p_k/2+\alpha R_k).
+\]
+Here the maximum uses only the corners of the input simplex.
+The possible facet normals are the three coordinate axes,
+the crosses of a material edge with an axis and, for a triangle,
+the plane normal. Indeed an exposed face of a Minkowski sum is
+the sum of the two exposed faces. A facet therefore contains a
+face from one summand or two nonparallel exposed segments.
+Intersecting the resulting inequalities on a line of sample centers
+gives a single integer interval. The rasterizer walks those spans.
+
+In the collocated grades, point moments vanish off the image of the
+point map. If $P$ denotes that linear coordinate restriction,
+$\ip{U}{V}_F=\ip{U}{PV}_F$ whenever $PU=U$. The adjoint on the
+other side vanishes there as well. We can restrict the deposition
+of the complementary tensor to this image exactly. We keep an
+unrestricted version for comparison.
+
+\subsection{A frame for closely spaced layers}
+A stack of almost parallel sheets illustrates the value of
+choosing the axes before choosing the pitch. To distinguish
+two very close layers one needs resolution along their common
+normal. There is no corresponding demand for resolution along
+the full width of a layer. We estimate how much of this saving
+survives a variation in normal direction.
+
+Let $a_f$ be the unnormalized face normals of the midpoint surface.
+Let $\Sigma$ be the mass covariance of $y$ and
+\begin{equation}
+ N=\frac{\sum_f a_fa_f^\T}{\sum_f\norm{a_f}^2},\qquad
+ n\in\arg\max_{\norm{u}=1}u^\T N u .
+\end{equation}
+Put $P=I-nn^\T$ and $\eta=1-n^\T N n$. We use a common transverse pitch $p$
+and a normal pitch
+\begin{align}
+ R_n&=\delta+\tfrac12\big(\max_i n^\T d_i-\min_i n^\T d_i\big),\\
+ p_n&=\min\left\{p,\sqrt{2p^2\eta+
+             2\tr(PNP\Sigma)+R_n^2/16}\right\}.
+ \label{eq:frame}
+\end{align}
+The middle term is a variance in length units squared. For
+independent mass samples $Y,Y'$ and a unit pole $U$ drawn with
+weights $\norm{a_f}^2$, it is
+$\E[(U^\T P(Y-Y'))^2]$. The expression accounts for uncertainty
+of the height over the extent of the sheet. The first term adds
+the same variance with isotropic covariance $p^2 I$.
+The coefficient $1/4$ on the travel scale in~\eqref{eq:frame}
+is a sampling choice. Only the stencil is stretched.
+All distances, covectors, inertias and positions remain in the
+physical Euclidean metric.
+
+If the bound saturates, or no area is present, we use the original
+axes. A repeated leading eigenvalue implies $\eta\geq1/2$ and
+therefore saturates the bound. Otherwise we complete $n$ to an
+orthonormal frame and use the pitches $(p,p,p_n)$. The phase and
+the transverse orientation affect sampling. Exact rotation
+equivariance is not claimed for the discrete field.
+
+\begin{prop}[Similarity in the normal coordinate]
+\label{prop:scale}
+Suppose the midpoint layers are parallel planes. Hold their
+transverse geometry and motion fixed and multiply the centered
+normal coordinates, normal drifts and clearance by $\gamma>0$.
+In the unsaturated range $p_n=R_n/4$, the normal address ranges and
+the normal part of the padded stencils are invariant. For fixed
+transverse pitch and bounded transverse motion, refining the
+normal scale in this way costs a bounded number of emissions.
+\end{prop}
+\begin{proof}
+Both dispersion terms vanish. In lattice units, the centered normal
+coordinates, the normal drift and $R_n/p_n=4$ do not change under
+the joint scaling. Fix the same sign of $n$ and phase. The
+transverse padding decreases weakly as $\gamma$ decreases, so
+does not add an unbounded number of transverse cells. It can
+change a stencil at a transverse grid boundary.
+\end{proof}
+
+A useful isolation condition follows directly. If two families
+are more than $R_n+p_n$ apart at the midpoint in the normal
+coordinate, they cannot share a sample. Thus a scaling that
+resolves the gap to a spectator can leave the tangential lattice
+coarse. This statement is conditional. A wide empty region, two
+unrelated stacks with different normals or a large range of free
+drifts can defeat the economy of the frame.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/layers.pdf}
+\caption{A strike among stationary layers. The two panels show the same
+free input. A coarse aggregate loses the sign change. In the frame of
+\eqref{eq:frame} the two approaching layers separate from the other
+six in measurement space. Trajectories are chords between the measured
+endpoints.}
+\label{fig:layers}
+\end{figure}

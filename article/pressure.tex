@@ -1,0 +1,107 @@
+\section{From infinite supports to finite material}
+\label{sec:aperture}
+
+Two lines can meet a mile beyond the ends of their segments.
+How can a register that has already summed the lines tell us
+where to apply its pressure? Imagine supporting one segment at
+its two ends. The ratio of the reactions locates a normal load
+along the segment. The same construction works with three supports
+on a triangle. The corner variations provide just these readings.
+
+For an emission with nonzero $G_i=G_i(\tau)$ define
+\begin{equation}
+ n_i=G_i/\norm{G_i},\qquad
+ \rho_{ir}=\frac{g_{ir}(\tau)\cdot G_i}{\norm{G_i}^2},\qquad
+ b_{ir}=\frac{\pos{\rho_{ir}}}{\sum_j\pos{\rho_{ij}}}.
+ \label{eq:foot}
+\end{equation}
+The $\rho$ sum to one. We use the component of the pressure along
+its own resultant, so variation of the area scale of an isolated
+face does not act as tangential friction.
+
+\begin{lemma}[Pressure foot]
+For an isolated nondegenerate translating incidence at entry, the
+$\rho$ are the affine coordinates of the closest points of its two
+unbounded supports.
+\end{lemma}
+\begin{proof}
+For a point the statement is immediate. For a line with endpoints
+$a,b$, write its foot as $a+\lambda(b-a)$. Under a normal variation
+of the endpoints the normal displacement of the foot is the
+variation at fixed $\lambda$, since the term
+$(b-a)\dif\lambda$ is tangent. Thus the two coefficients are
+$1-\lambda,\lambda$. The same argument applies to a plane with
+two tangent directions. Variations in the common normal direction
+have zero first variation of $\nu$ at the incidence geometry.
+For instance, if $u,v$ are the tangents, varying either along
+$u\times v$ has zero first variation of $\norm{u\times v}$.
+The shared nonzero scale cancels from~\eqref{eq:foot}.
+\end{proof}
+
+Write $r_i=\sum_r(\rho_{ir}-b_{ir})x_{ir}(\tau)$.
+The point with weights $b$ is on the closed simplex. The distance
+$\norm{r_i}$ back to this point is exact for a segment and is an
+upper bound on the closest distance back to a triangle.
+For an isolated incidence this correction is tangential.
+The pressure uses the normal section of a ball of radius $\delta$,
+\begin{equation}
+ c_i=\norm{G_i}\,\chi_i
+      \sqrt{\pos{1-\norm{r_i}^2/\delta^2}} .
+ \label{eq:weight}
+\end{equation}
+This continuous reduction near an edge allows the two incident
+faces of a convex ridge to contribute even if both plane feet lie
+slightly beyond the respective faces. It is a constitutive extension.
+It does not give exact closest points for arbitrary pairs of clipped
+simplices.
+
+\subsection{The boundary term}
+For the two surface grades $\chi_i=1$. A physical reason to
+distinguish the two lower grades is sliding. Assigning every
+interior vertex the response of a free bead introduces resistance
+to tangential motion between parallel sheets. For a vertex of a
+triangular sheet define
+\begin{equation}
+ t_i=\sum_{(i,j,k)\in K}(y_j-y_k),\qquad
+ N_i=\sum_{f\ni i} a_f .
+\end{equation}
+The corners are cycled into the stated order. Interior half-edges
+cancel. On the boundary take $b_i^\partial$ to be the unit direction
+of $N_i\times t_i$, with zero for an undefined direction.
+At an interior vertex set $b_i^\partial=0$. For a rim segment
+project the sum of its two endpoint directions perpendicular to
+the segment and normalize, with the same zero convention.
+For these lower grades use $\chi_i=\pos{n_i\cdot b_i^\partial}$.
+A free point or strand supplied independently of any sheet takes
+$\chi_i=1$. The lower grades allow a rim to resist a strike in
+the tangent plane of the sheet. They are not a law of dry friction.
+
+\subsection{A balanced load}
+Removing the unsupported end of a load can leave a force
+with no reaction. The remaining directions have to supply
+their own balance. At a sample put $C=\sum_i c_i$,
+$f=\sum_i c_i n_i$ and
+$H_\tau=\tfrac12\sum_i\norm{G_i(\tau)}$. Define
+\begin{equation}
+  D=\tfrac12(C-\norm f),\qquad
+  \widehat g_{ir}=\frac{c_i b_{ir}}{H_\tau}
+       \left(n_i-\frac fC\right).
+ \label{eq:load}
+\end{equation}
+The triangle inequality gives $D\geq0$. A single direction has
+$D=0$. Two opposite directions give the smaller of the two loads.
+Only $D>0$ admits pressure, with the additional requirement
+$B\leq\delta D$ in the signed grades. We keep the original
+clock~\eqref{eq:clock} throughout. Zero denominators give zero
+response. The loads sum to zero over all occurrences at a sample
+since $\sum_r b_{ir}=1$. The common scale $H_\tau$ fixes how this
+sample shares mass with other samples. The eventual scalar
+projection at the site is invariant under a common rescaling when
+the mass shares are held fixed.
+
+The scalar $D$ measures the amount of opposition left after
+clipping. A balanced set of forces can still have a nonzero
+moment about the origin. We postpone that condition until the
+loads from all the registers have returned to the material.
+At that point there is a single physical moment of inertia
+against which to impose it.

@@ -1,0 +1,88 @@
+\section{Corner covectors and signs}
+\label{app:pullbacks}
+
+These formulas give the local transpose actions used by the
+implementation. Each argument on the left of a polarization is
+frozen. At the right time slot, write the current corners as
+$p,a,b,c$ and denote the residual contracted against the variation
+by $r$. A formula written for a single contribution extends to a
+whole field by linearity in the frozen factor.
+
+\subsection{Vector supports}
+For $p-q$, the corner covectors of $\ip{r}{p-q}$ are $r,-r$.
+With both orders retained, at one sample of $N$ points the
+aggregate initial translation covector is
+$2(Np_i-\sum_j p_j)$. Its endpoint change uses the same formula
+with the free displacements. Thus all data for the point approach
+clock can be accumulated as centered vector moments.
+
+For the point--line form let $u=b-a$. The three derivatives of
+$\ip{r}{(p-a)\times u}$ are
+\begin{align}
+ g_p&=u\times r,\nonumber\\
+ g_a&=(p-b)\times r,\qquad g_b=r\times(p-a).
+ \label{eq:pe}
+\end{align}
+They sum to zero. To accumulate the line side, let $T_i(t)$
+denote the three by four matrix taking $\bar p$ to $R_{pi}(t)$
+for the line at time $t$. At a frozen endpoint $\sigma$ and
+current time $\tau$ form
+\[
+ M=\sum_j P_j(\sigma)P_j(\tau)^\T,\qquad D=T_i(\sigma)M.
+\]
+Write its columns as $D_1,D_2,D_3,D_4$. Then
+$\sum_j r_j=D_4$ and
+$\sum_j p_j(\tau)\times r_j=\sum_{k=1}^3 e_k\times D_k$.
+These are exactly the two terms needed by~\eqref{eq:pe}. On
+the point side the matrix is
+$\sum_i T_i(\sigma)^\T T_i(\tau)$. The two frozen endpoints
+combine with coefficients $1-\tau,\tau$ for the final vector
+pullback.
+
+\subsection{Scalar supports}
+For a point acting on a moving plane let
+$(z,\zeta)=\sum_j (P_j(0)^\T F(0))P_j(t)$ and
+$w=z-\zeta a$. The scalar whose derivative is required on the
+plane is $w\cdot((b-a)\times(c-a))$, with $z,\zeta$ held fixed.
+Consequently
+\begin{align}
+ g_b&=(c-a)\times w,\qquad
+ g_c=w\times(b-a),\nonumber\\
+ g_a&=-\zeta n-g_b-g_c .
+ \label{eq:vf}
+\end{align}
+On the point side the first three coordinates of the transpose
+action in Theorem~\ref{thm:polar} suffice.
+
+For a segment let $T=G_i(t)$ from~\eqref{eq:pullsum} and
+$w=g_{i,b}(t)$ from~\eqref{eq:pullb}. Then
+\begin{align}
+ \beta&=(T\cdot w)/\norm{T}^2,\qquad \sigma=\sat(\beta),\\
+ (b_{i,a},b_{i,b})&=(1-\sigma,\sigma),\nonumber\\
+ \norm{r_i}^2&=(\beta-\sigma)^2\norm{b-a}^2.\nonumber
+\end{align}
+These identities remove a second evaluation of the first corner
+in the compact line kernel. They follow from $\rho_{i,a}+
+\rho_{i,b}=1$ in~\eqref{eq:foot}. None of these derivatives
+requires the label of the source of an incoming force.
+
+\subsection{A numerical cross-check}
+A rational elimination on 42 integer-generated lines gives
+rank 20 for the matrix of flattened dyads. The two translation
+measurements have ranks 14 and 18, with joint rank 32 on the same
+sample of initial lines. Direct summation of the
+mixed scalar in~\eqref{eq:polarized} and the field contraction
+in~\eqref{eq:pairfree} both give $-232\,914$ on the supplied
+signed integer example. The implementation checks 45,000 integer
+interval groups against explicit sums and 1,024 rasterized
+primitives against 472,746 individual cell tests. These finite
+checks exercise the algebra and its indexing. They play no part
+in the rank proofs.
+
+A separate check evaluates the bound of Lemma~\ref{lem:majorant}
+on 20,000 imposed two-triangle states at eight scales per
+displacement. The shared-edge bending energy is evaluated directly
+as $b\norm{n_1-n_2}^2/4$ with $n_1,n_2$ the two area vectors.
+Across the 160,000 evaluations the smallest area ratio was
+$0.500005$ and the largest positive work residual, divided by one
+plus the starting strain energy, was $6.02\times 10^{-15}$.

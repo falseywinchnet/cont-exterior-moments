@@ -1,0 +1,26 @@
+{
+ "matching_records_excluding_totalMs": [
+  "algebra",
+  "binary",
+  "simultaneous",
+  "holes",
+  "stacks",
+  "panels",
+  "confirmation-panels",
+  "slip",
+  "rough",
+  "stronger",
+  "folds",
+  "confirmation-folds"
+ ],
+ "identical_arrays": [
+  "aperture.npz",
+  "closing.npz",
+  "failure.npz",
+  "impact.npz",
+  "intact.npz",
+  "return.npz",
+  "stack-0.npz",
+  "stack-1.npz"
+ ]
+}

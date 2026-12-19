@@ -1,0 +1,22 @@
+{
+ "name": "intact",
+ "first": null,
+ "events": [
+  16
+ ],
+ "proof": {
+  "denominator": 131072,
+  "normalscale": 262144,
+  "disjoint": 1177,
+  "tests": 49434,
+  "proposals": 54368,
+  "fallback": 0,
+  "unknown": 0,
+  "gap": 9.552740762257467e-07
+ },
+ "unresolved": [],
+ "error": 1.445118053000627e-07,
+ "loss": 0.0004023535551145678,
+ "input": 1.3612500000000405,
+ "step": 0.01
+}

@@ -1,0 +1,6 @@
+{'rank': 20, 'polarization': -232914, 'groups': 45000, 'certified': 3276}
+single 1536 5.1287964986102e-09 5.134781488891349e-15 batch 1.6359136267851682e-13
+slip 1.3701423864912114e-06 6.661338147750939e-16
+holes 32
+chart False separation 25 error 2.0
+chart True separation 96 error 9.699786906094576e-05

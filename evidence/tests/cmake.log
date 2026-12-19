@@ -1,0 +1,33 @@
+-- The CXX compiler identification is AppleClang 21.0.0.21000334
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.8s)
+-- Generating done (0.0s)
+-- Build files have been written to: ./build/cmake
+[  7%] Building CXX object CMakeFiles/stencil_test.dir/checks/stencils.cpp.o
+[ 15%] Building CXX object CMakeFiles/stencil_test.dir/native/space.cpp.o
+[ 23%] Building CXX object CMakeFiles/thin.dir/native/thin.cpp.o
+[ 30%] Building CXX object CMakeFiles/thin.dir/native/pressure.cpp.o
+[ 38%] Building CXX object CMakeFiles/stencil_test.dir/native/chart.cpp.o
+[ 46%] Building CXX object CMakeFiles/thin.dir/native/return.cpp.o
+[ 53%] Linking CXX executable stencil_test
+[ 53%] Built target stencil_test
+[ 61%] Building CXX object CMakeFiles/thin.dir/native/elastic.cpp.o
+[ 69%] Building CXX object CMakeFiles/thin.dir/native/space.cpp.o
+[ 76%] Building CXX object CMakeFiles/thin.dir/native/chart.cpp.o
+[ 84%] Linking CXX shared library libthin.dylib
+[ 84%] Built target thin
+[ 92%] Building CXX object CMakeFiles/replay_test.dir/checks/native.cpp.o
+[100%] Linking CXX executable replay_test
+[100%] Built target replay_test
+Test project ./build/cmake
+    Start 1: interval_raster
+1/1 Test #1: interval_raster ..................   Passed    0.36 sec
+
+100% tests passed out of 1
+
+Total Test time (real) =   0.37 sec
+4908 native calls, largest state difference 0, largest momentum error 1.61713120799e-13, largest positive loss-bound residual 7.37188088351e-14

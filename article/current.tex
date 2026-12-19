@@ -1,0 +1,223 @@
+\section{An incidence current on material simplices}
+\label{sec:algebra}
+
+The point and the plane in~\eqref{eq:opening} have a useful
+property in common. Each can be written down in isolation and the
+test of incidence is bilinear in the two descriptions. An edge
+has the same property once we supply a second vector along with
+its tangent. The extra vector records the moment of the tangent
+about a fixed origin.
+
+\subsection{The bilinear observable}
+Take the scalar $1$ as the last coordinate of an affine point.
+At one common spatial origin write
+\begin{align}
+ P(p)&=(p,1),\\
+ L(a,b)&=(u,m)=(b-a,a\times b),\\
+ F(a,b,c)&=(n,-n\cdot a),\qquad n=(b-a)\times(c-a).
+ \label{eq:blades}
+\end{align}
+These are the coordinate arrays of the first three grades of a
+homogeneous exterior product, up to a choice of dual and signs.
+They do not require a unit tangent or a unit normal.
+Let $J(u,m)=(m,u)$. Table~\ref{tab:forms} gives the four vector
+or scalar residuals used in this paper. The orientation of either
+simplex may be changed consistently at every time without changing
+the following quadratic.
+
+\begin{table}[t]
+\caption{Residuals of simultaneous affine supports}
+\label{tab:forms}
+\centering\small
+\begin{tabular}{lll}
+\toprule
+Supports & $R$ & Scale $\nu$\\
+\midrule
+Point, point & $p-q$ & $1$\\
+Point, line & $p\times u-m$ & $\norm{u}$\\
+Point, plane & $P^\T F$ & $\norm{n}$\\
+Line, line & $L_i^\T J L_j$ & $\norm{u_i\times u_j}$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For a single pair with $\nu>0$, $\norm{R}/\nu$ is the distance
+between the two infinite affine supports. This follows by orthogonal
+projection. In the last row, expansion gives
+$(a_i-a_j)\cdot(u_i\times u_j)$ with our convention for moments.
+Parallel lines give $R=0$ identically. This is one reason to retain
+the lower grades.
+
+Let $\ell$ denote a sample and its grade. Write $a_i(s),b_j(s)$
+for the arrays~\eqref{eq:blades} emitted there by its two source
+families. Each component of $R_{ij}$ has the form
+$a_i^\T C_k b_j$ for a fixed matrix $C_k$. For example the linear
+map taking $P$ to the point--line residual has columns
+$e_1\times u,e_2\times u,e_3\times u,-m$. The symmetric grades use
+both orders, including their zero diagonals. Define
+\begin{equation}
+ S(s)=\sum_{i,j}\ip{R_{ij}(0)}{R_{ij}(s)},\qquad
+ A=S(0),\quad B=S(1).
+ \label{eq:polarized}
+\end{equation}
+We give each occurrence unit weight. Notice that $A$ is a sum
+of squares, whereas $B$ can have either sign. To compute them as
+written would require a determination of the contributors to
+each product. The following interchange allows both families to
+finish their additions separately.
+
+\begin{thm}[Superposition and variation]
+\label{thm:polar}
+For $U(s)=\sum_i a_i(0)a_i(s)^\T$ and
+$V(s)=\sum_j b_j(0)b_j(s)^\T$,
+\begin{equation}
+ S(s)=\sum_k\ip{U(s)}{C_k V(s) C_k^\T}_{F}.
+ \label{eq:pairfree}
+\end{equation}
+Here $\ip{\cdot}{\cdot}_F$ is the Frobenius inner product.
+Holding the left time argument fixed, the covector at the current
+$a_i(s)$ is $\sum_k C_k V(s)^\T C_k^\T a_i(0)$.
+There is an analogous expression at $b_j(s)$.
+For equal families both appearances of an emission are varied.
+\end{thm}
+\begin{proof}
+Expand each matrix entry of~\eqref{eq:pairfree} and collect the two
+factors at time zero. The remaining factors have time $s$ and exactly
+the same component index $k$. Differentiation with respect to one
+right factor leaves the stated matrix action. For shared variables
+the chain rule adds their two differentials.
+\end{proof}
+
+For a primitive $i$ and its corner $r$, let $g_{ir}(s)$ denote this
+differential pulled back to the position of the corner, before sums
+over incident primitives. Set $G_i(s)=\sum_r g_{ir}(s)$.
+In particular $g(0)=\tfrac12\grad A$. Both the definition and its
+implementation keep the spatial support of the emitted marks fixed
+while taking this variation. Movement of a sampling boundary is not
+a term of this constitutive impulse.
+
+\subsection{A minimum dimension and a smaller measurement}
+\label{sec:rank}
+For lines the static field $M=\sum_i L_i L_i^\T$ is a symmetric
+six by six matrix. Counting the upper triangle gives 21 slots.
+One slot is redundant since $\tr(JM)=0$. It is less evident
+that the other twenty are indispensable. A query line obeys
+the same quadratic restriction as a source line, so it might
+never read some of the information written by the sources.
+The answer depends on what we ask the query to return.
+
+\begin{thm}[Dimension of the squared line observable]
+\label{thm:rank}
+Consider arbitrary finite positive real measures on affine lines
+represented by nonzero tangents and unnormalized moments. An encoding
+consists of $k$ scalar integrals against fixed functions of the line.
+From these integrals a decoder must return
+\[
+       Q(q)=\int(q^\T J L)^2\,\dif\mu(L)
+\]
+for every line $q$. In exact real arithmetic the least $k$ is $20$.
+For only the translational axis
+\[
+       W(u,m)=\int u_L\,(u\cdot m_L+m\cdot u_L)\,\dif\mu(L)
+\]
+the least $k$ is $14$. The same lower bound holds for returning
+$u\times W$ alone.
+\end{thm}
+\begin{proof}
+Every $u\ne0$ and $m\perp u$ occur, by taking
+$a=(u\times m)/\norm{u}^2$, $b=a+u$. Suppose a symmetric quadratic
+form vanishes on these lines. Setting $m=0$ kills its first diagonal
+block. Taking $u$ to zero through vectors perpendicular to an arbitrary
+$m$ kills the other block. The mixed block $D$ then satisfies
+$u^\T Dm=0$ for all $u\perp m$. Every vector is an eigenvector of $D$,
+so $D$ is scalar. Consequently the span of the line dyads is precisely
+the 20-dimensional hyperplane $J^\perp\subset\sym_6$.
+If $Q$ vanishes for a signed combination $M$ of these dyads, $JMJ$
+is proportional to $J$, whence $M=0$ by the trace relation.
+
+For the axis put
+\[
+ X=\int u_Lu_L^\T\,\dif\mu,\qquad
+ Y=\int u_Lm_L^\T\,\dif\mu .
+\]
+Only $W=Xm+Yu$ is required. The projection of the previous hyperplane
+onto $X,Y$ is all of $\sym_3$ times the trace-free three by three
+matrices, of dimension $6+8$. If $u\times(Xm+Yu)$ vanishes for all
+queries, $m=0$ gives $Y$ scalar, hence zero. For each $m$ take two
+nonparallel $u$ perpendicular to it. Then $Xm=0$.
+
+Finally, in either case choose as many independent source responses as
+the dimension just established. Fewer linear measurements of their
+weights have a nonzero kernel. Two small opposite perturbations of
+strictly positive weights along this kernel give identical encodings
+and different responses, even for a nonlinear decoder.
+\end{proof}
+
+This difference of six entries suggests a way to arrange the
+calculation in time. The clock needs a single scalar for the
+entire sample. The forces need an axis at each line. Only the
+distribution of the force between the two endpoints needs the
+remaining moment, and that distribution is needed at just one
+instant. We can postpone choosing the instant until the first
+two measurements are complete.
+
+\begin{thm}[Exchange of the temporal factors]
+\label{thm:exchange}
+At one line sample let $s_{ij}=L_i(0)^\T J L_j(0)$.
+Define $W_i(t)=\sum_j s_{ij}u_j(t)$ and $Z_i(t)=\sum_j s_{ij}m_j(t)$.
+Then
+\begin{align}
+ S(t)&=2\sum_i m_i(t)\cdot W_i(t),\label{eq:exchange}\\
+ G_i(t)&=2u_i(t)\times W_i(t),\label{eq:pullsum}\\
+ g_{i,b}(t)&=2[Z_i(t)+W_i(t)\times a_i(t)].
+ \label{eq:pullb}
+\end{align}
+In~\eqref{eq:pullb}, $a_i(t)$ is the first endpoint of the line.
+For linear vertex motion, the initial field of 14 coefficients and
+one mixed matrix of 18 coefficients give $A,B$, the initial
+translation forces and $W_i$ at every time. Once the scalar clock is
+set, one further matrix of 18 coefficients gives the exact variation
+at that time.
+\end{thm}
+\begin{proof}
+The two terms in $\sum_{ij}s_{ij}
+(u_i(t)\cdot m_j(t)+m_i(t)\cdot u_j(t))$ agree by exchange
+of $i$ and $j$. This proves~\eqref{eq:exchange}.
+Differentiating $u=b-a$ and $m=a\times b$ in both appearances of
+the line gives~\eqref{eq:pullsum} and~\eqref{eq:pullb}.
+The initial $W$ is the axis of Theorem~\ref{thm:rank}.
+The matrix $\sum_j u_j(1)L_j(0)^\T$ acts on $J L_i(0)$ to give
+$W_i(1)$. The tangent is affine, so $W_i(t)$ interpolates exactly.
+The moment $m_j(t)$ can be quadratic. Accumulating
+$\sum_j m_j(t)L_j(0)^\T$ at the required time finishes the evaluation.
+\end{proof}
+
+The last matrix can overwrite the first two. The peak live line
+measurement therefore has 32 entries. The counters, scalar clock, material
+stencils and force coordinates are separate storage. No minimality
+claim is made for the complete workspace.
+
+\begin{cor}[Joint encoding]
+\label{cor:joint}
+Suppose a single additive encoding must answer, for every initial
+query line, both its initial translation axis and the same moment
+with source tangents replaced by their freely specified final
+values. Then 32 scalar measurements are necessary and sufficient.
+\end{cor}
+\begin{proof}
+The preceding construction attains 32. For a fixed initial source
+line change only its final tangent. Taking the difference of these
+two inputs leaves all 14 initial coordinates zero and supplies
+$(u_j(1)-u'_j(1))L_j(0)^\T$ in the mixed field. Differences of
+admissible final tangents span $\R^3$ and initial line coordinates
+span $\R^6$. The mixed differences therefore span all 18 coordinates.
+A mixed matrix that acts as zero on every $J L_i(0)$ is zero.
+Projection of the joint range onto its initial component has
+dimension 14 by Theorem~\ref{thm:rank}. Rank--nullity and the
+positive-weight argument of that theorem give the lower bound.
+\end{proof}
+
+The bound concerns a single additive encoding for both axes.
+Rereading sources changes this information requirement. So does
+asking for just the collective energy. We shall use the collective
+reading to decide when to apply the individual loads.

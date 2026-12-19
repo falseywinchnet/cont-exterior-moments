@@ -1,0 +1,6262 @@
+[
+ {
+  "case": "coil",
+  "seed": 3167183,
+  "step": 38,
+  "proof": [
+   19,
+   19,
+   19
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167183,
+  "step": 39,
+  "proof": [
+   18,
+   18,
+   18
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167183,
+  "step": 40,
+  "proof": [
+   9,
+   9,
+   9
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167183,
+  "step": 41,
+  "proof": [
+   8,
+   8,
+   8
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167183,
+  "step": 42,
+  "proof": [
+   7,
+   7,
+   7
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167184,
+  "step": 33,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167184,
+  "step": 34,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167184,
+  "step": 39,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167185,
+  "step": 33,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167185,
+  "step": 34,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167185,
+  "step": 39,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167185,
+  "step": 40,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167185,
+  "step": 41,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167187,
+  "step": 32,
+  "proof": [
+   4,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167187,
+  "step": 33,
+  "proof": [
+   20,
+   20,
+   20
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167187,
+  "step": 34,
+  "proof": [
+   13,
+   13,
+   13
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167187,
+  "step": 35,
+  "proof": [
+   9,
+   9,
+   9
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167187,
+  "step": 36,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167187,
+  "step": 38,
+  "proof": [
+   9,
+   9,
+   9
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167187,
+  "step": 39,
+  "proof": [
+   14,
+   14,
+   14
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167187,
+  "step": 40,
+  "proof": [
+   10,
+   10,
+   10
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167187,
+  "step": 41,
+  "proof": [
+   11,
+   11,
+   11
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167187,
+  "step": 42,
+  "proof": [
+   8,
+   8,
+   8
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167188,
+  "step": 41,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167189,
+  "step": 33,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167189,
+  "step": 34,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167189,
+  "step": 35,
+  "proof": [
+   6,
+   6,
+   6
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167189,
+  "step": 40,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167189,
+  "step": 41,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167189,
+  "step": 42,
+  "proof": [
+   3,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167191,
+  "step": 33,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167191,
+  "step": 34,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167193,
+  "step": 35,
+  "proof": [
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167193,
+  "step": 36,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167193,
+  "step": 37,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167193,
+  "step": 38,
+  "proof": [
+   6,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167193,
+  "step": 39,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167193,
+  "step": 40,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167193,
+  "step": 41,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167193,
+  "step": 42,
+  "proof": [
+   6,
+   6,
+   6
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167195,
+  "step": 33,
+  "proof": [
+   2,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167195,
+  "step": 34,
+  "proof": [
+   2,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167195,
+  "step": 38,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167197,
+  "step": 41,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167197,
+  "step": 42,
+  "proof": [
+   7,
+   7,
+   7
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167199,
+  "step": 33,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167199,
+  "step": 34,
+  "proof": [
+   3,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167200,
+  "step": 33,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167200,
+  "step": 34,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167203,
+  "step": 42,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167204,
+  "step": 42,
+  "proof": [
+   28,
+   26,
+   26
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167207,
+  "step": 34,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167207,
+  "step": 38,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167207,
+  "step": 39,
+  "proof": [
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167207,
+  "step": 40,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167208,
+  "step": 33,
+  "proof": [
+   6,
+   6,
+   6
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167208,
+  "step": 34,
+  "proof": [
+   6,
+   6,
+   6
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167208,
+  "step": 35,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167208,
+  "step": 41,
+  "proof": [
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167208,
+  "step": 42,
+  "proof": [
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167209,
+  "step": 42,
+  "proof": [
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167211,
+  "step": 42,
+  "proof": [
+   3,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167212,
+  "step": 32,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167212,
+  "step": 33,
+  "proof": [
+   17,
+   17,
+   17
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167212,
+  "step": 34,
+  "proof": [
+   7,
+   7,
+   7
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167212,
+  "step": 35,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167212,
+  "step": 38,
+  "proof": [
+   8,
+   7,
+   7
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167212,
+  "step": 39,
+  "proof": [
+   7,
+   7,
+   7
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167212,
+  "step": 40,
+  "proof": [
+   10,
+   10,
+   10
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167212,
+  "step": 41,
+  "proof": [
+   10,
+   10,
+   10
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167212,
+  "step": 42,
+  "proof": [
+   10,
+   10,
+   10
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167213,
+  "step": 41,
+  "proof": [
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 3167213,
+  "step": 42,
+  "proof": [
+   4,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168206,
+  "step": 23,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168206,
+  "step": 24,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168207,
+  "step": 25,
+  "proof": [
+   2,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168207,
+  "step": 26,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168207,
+  "step": 38,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168207,
+  "step": 39,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168207,
+  "step": 41,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168207,
+  "step": 42,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168208,
+  "step": 29,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168208,
+  "step": 30,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168208,
+  "step": 31,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168208,
+  "step": 41,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168209,
+  "step": 27,
+  "proof": [
+   5,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168209,
+  "step": 28,
+  "proof": [
+   6,
+   6,
+   6
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168209,
+  "step": 29,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168209,
+  "step": 30,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168209,
+  "step": 31,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168209,
+  "step": 32,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168209,
+  "step": 33,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168211,
+  "step": 29,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168211,
+  "step": 30,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168211,
+  "step": 31,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168211,
+  "step": 32,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168211,
+  "step": 38,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168211,
+  "step": 39,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168211,
+  "step": 40,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168213,
+  "step": 38,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168214,
+  "step": 24,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168214,
+  "step": 25,
+  "proof": [
+   6,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168214,
+  "step": 26,
+  "proof": [
+   13,
+   7,
+   7
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168214,
+  "step": 27,
+  "proof": [
+   14,
+   11,
+   11
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168214,
+  "step": 28,
+  "proof": [
+   12,
+   7,
+   7
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168214,
+  "step": 29,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168214,
+  "step": 30,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168214,
+  "step": 37,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168214,
+  "step": 38,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168214,
+  "step": 39,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168214,
+  "step": 40,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168214,
+  "step": 41,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168214,
+  "step": 42,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168215,
+  "step": 35,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168216,
+  "step": 30,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168216,
+  "step": 31,
+  "proof": [
+   5,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168216,
+  "step": 32,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168216,
+  "step": 38,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168217,
+  "step": 29,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168217,
+  "step": 30,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168218,
+  "step": 27,
+  "proof": [
+   2,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168218,
+  "step": 30,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168218,
+  "step": 31,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168218,
+  "step": 32,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168218,
+  "step": 35,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168218,
+  "step": 36,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168218,
+  "step": 37,
+  "proof": [
+   6,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168218,
+  "step": 38,
+  "proof": [
+   11,
+   10,
+   10
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168218,
+  "step": 39,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168219,
+  "step": 40,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168219,
+  "step": 41,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168219,
+  "step": 42,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168220,
+  "step": 41,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168220,
+  "step": 42,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168222,
+  "step": 24,
+  "proof": [
+   2,
+   2,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168222,
+  "step": 25,
+  "proof": [
+   7,
+   3,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168222,
+  "step": 26,
+  "proof": [
+   7,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168222,
+  "step": 27,
+  "proof": [
+   7,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168222,
+  "step": 28,
+  "proof": [
+   5,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168222,
+  "step": 29,
+  "proof": [
+   3,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168222,
+  "step": 30,
+  "proof": [
+   4,
+   1,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168222,
+  "step": 31,
+  "proof": [
+   3,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168222,
+  "step": 32,
+  "proof": [
+   4,
+   3,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168222,
+  "step": 33,
+  "proof": [
+   4,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168222,
+  "step": 34,
+  "proof": [
+   4,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168222,
+  "step": 35,
+  "proof": [
+   4,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168222,
+  "step": 36,
+  "proof": [
+   6,
+   6,
+   6
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168222,
+  "step": 37,
+  "proof": [
+   7,
+   6,
+   3
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168222,
+  "step": 40,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168223,
+  "step": 38,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168223,
+  "step": 39,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168223,
+  "step": 40,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168223,
+  "step": 41,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168223,
+  "step": 42,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168224,
+  "step": 24,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168224,
+  "step": 25,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168224,
+  "step": 26,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168224,
+  "step": 28,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168224,
+  "step": 30,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168224,
+  "step": 31,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168224,
+  "step": 32,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168224,
+  "step": 33,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168224,
+  "step": 34,
+  "proof": [
+   3,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168224,
+  "step": 35,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168225,
+  "step": 24,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168225,
+  "step": 25,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168225,
+  "step": 26,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168225,
+  "step": 27,
+  "proof": [
+   4,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168225,
+  "step": 28,
+  "proof": [
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168225,
+  "step": 29,
+  "proof": [
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168225,
+  "step": 30,
+  "proof": [
+   4,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168225,
+  "step": 31,
+  "proof": [
+   4,
+   4,
+   3
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168225,
+  "step": 32,
+  "proof": [
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168225,
+  "step": 33,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168225,
+  "step": 34,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168225,
+  "step": 35,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168225,
+  "step": 36,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168225,
+  "step": 37,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168225,
+  "step": 38,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168225,
+  "step": 39,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168225,
+  "step": 40,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168225,
+  "step": 41,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168225,
+  "step": 42,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168226,
+  "step": 29,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168226,
+  "step": 30,
+  "proof": [
+   3,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168226,
+  "step": 31,
+  "proof": [
+   3,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168226,
+  "step": 32,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168226,
+  "step": 40,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168226,
+  "step": 41,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168226,
+  "step": 42,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168227,
+  "step": 28,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168227,
+  "step": 29,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168227,
+  "step": 30,
+  "proof": [
+   4,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168227,
+  "step": 31,
+  "proof": [
+   7,
+   7,
+   7
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168227,
+  "step": 32,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168227,
+  "step": 33,
+  "proof": [
+   7,
+   6,
+   6
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168227,
+  "step": 34,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168227,
+  "step": 35,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168227,
+  "step": 36,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168227,
+  "step": 37,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168227,
+  "step": 38,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168227,
+  "step": 39,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168227,
+  "step": 40,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168228,
+  "step": 32,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168228,
+  "step": 33,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168228,
+  "step": 34,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168228,
+  "step": 35,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168228,
+  "step": 36,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168228,
+  "step": 37,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168228,
+  "step": 38,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168228,
+  "step": 40,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168228,
+  "step": 41,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168228,
+  "step": 42,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168229,
+  "step": 26,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168229,
+  "step": 27,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168229,
+  "step": 28,
+  "proof": [
+   6,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168229,
+  "step": 29,
+  "proof": [
+   8,
+   2,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168229,
+  "step": 30,
+  "proof": [
+   9,
+   7,
+   7
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168229,
+  "step": 31,
+  "proof": [
+   8,
+   7,
+   7
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168229,
+  "step": 32,
+  "proof": [
+   10,
+   10,
+   10
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168229,
+  "step": 33,
+  "proof": [
+   9,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168229,
+  "step": 34,
+  "proof": [
+   4,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168229,
+  "step": 35,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168229,
+  "step": 36,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168229,
+  "step": 37,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168230,
+  "step": 39,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168230,
+  "step": 40,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168231,
+  "step": 39,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168231,
+  "step": 40,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168231,
+  "step": 41,
+  "proof": [
+   3,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168233,
+  "step": 26,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168233,
+  "step": 27,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168233,
+  "step": 28,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168233,
+  "step": 29,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168233,
+  "step": 30,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168233,
+  "step": 31,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168233,
+  "step": 32,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168233,
+  "step": 33,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168233,
+  "step": 34,
+  "proof": [
+   3,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168233,
+  "step": 35,
+  "proof": [
+   3,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168233,
+  "step": 36,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168233,
+  "step": 37,
+  "proof": [
+   3,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168234,
+  "step": 39,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168234,
+  "step": 40,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168235,
+  "step": 30,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168235,
+  "step": 31,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168235,
+  "step": 32,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168235,
+  "step": 33,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168235,
+  "step": 38,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168235,
+  "step": 39,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168236,
+  "step": 30,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168236,
+  "step": 38,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168236,
+  "step": 39,
+  "proof": [
+   2,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168236,
+  "step": 40,
+  "proof": [
+   2,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168236,
+  "step": 41,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168237,
+  "step": 24,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168237,
+  "step": 25,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168237,
+  "step": 26,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168237,
+  "step": 27,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168237,
+  "step": 28,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168237,
+  "step": 29,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168237,
+  "step": 31,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168237,
+  "step": 32,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168237,
+  "step": 33,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168237,
+  "step": 34,
+  "proof": [
+   2,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 3168237,
+  "step": 35,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267052,
+  "step": 31,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267052,
+  "step": 32,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267052,
+  "step": 33,
+  "proof": [
+   17,
+   17,
+   17
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267052,
+  "step": 34,
+  "proof": [
+   19,
+   19,
+   19
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267052,
+  "step": 35,
+  "proof": [
+   7,
+   7,
+   7
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267052,
+  "step": 36,
+  "proof": [
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267052,
+  "step": 37,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267052,
+  "step": 38,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267052,
+  "step": 39,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267052,
+  "step": 40,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267052,
+  "step": 41,
+  "proof": [
+   17,
+   17,
+   17
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267052,
+  "step": 42,
+  "proof": [
+   14,
+   13,
+   13
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267053,
+  "step": 34,
+  "proof": [
+   4,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267053,
+  "step": 38,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267053,
+  "step": 39,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267053,
+  "step": 40,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267053,
+  "step": 41,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267053,
+  "step": 42,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267056,
+  "step": 33,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267056,
+  "step": 34,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267056,
+  "step": 35,
+  "proof": [
+   6,
+   6,
+   6
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267056,
+  "step": 38,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267056,
+  "step": 39,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267056,
+  "step": 40,
+  "proof": [
+   4,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267056,
+  "step": 41,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267056,
+  "step": 42,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267057,
+  "step": 33,
+  "proof": [
+   4,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267057,
+  "step": 34,
+  "proof": [
+   4,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267057,
+  "step": 35,
+  "proof": [
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267057,
+  "step": 38,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267057,
+  "step": 39,
+  "proof": [
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267057,
+  "step": 40,
+  "proof": [
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267057,
+  "step": 41,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267057,
+  "step": 42,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267058,
+  "step": 32,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267058,
+  "step": 33,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267058,
+  "step": 34,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267058,
+  "step": 35,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267058,
+  "step": 41,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267060,
+  "step": 42,
+  "proof": [
+   4,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267061,
+  "step": 32,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267061,
+  "step": 33,
+  "proof": [
+   4,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267061,
+  "step": 34,
+  "proof": [
+   4,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267061,
+  "step": 35,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267061,
+  "step": 36,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267061,
+  "step": 37,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267061,
+  "step": 38,
+  "proof": [
+   3,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267061,
+  "step": 39,
+  "proof": [
+   3,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267061,
+  "step": 40,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267061,
+  "step": 41,
+  "proof": [
+   12,
+   12,
+   12
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267061,
+  "step": 42,
+  "proof": [
+   25,
+   23,
+   23
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267062,
+  "step": 35,
+  "proof": [
+   4,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267062,
+  "step": 38,
+  "proof": [
+   10,
+   9,
+   9
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267062,
+  "step": 39,
+  "proof": [
+   9,
+   9,
+   9
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267062,
+  "step": 40,
+  "proof": [
+   7,
+   7,
+   7
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267062,
+  "step": 41,
+  "proof": [
+   7,
+   7,
+   7
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267062,
+  "step": 42,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267064,
+  "step": 34,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267064,
+  "step": 37,
+  "proof": [
+   4,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267064,
+  "step": 38,
+  "proof": [
+   13,
+   13,
+   13
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267064,
+  "step": 39,
+  "proof": [
+   9,
+   9,
+   9
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267064,
+  "step": 40,
+  "proof": [
+   9,
+   9,
+   9
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267064,
+  "step": 41,
+  "proof": [
+   8,
+   8,
+   8
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267064,
+  "step": 42,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267065,
+  "step": 32,
+  "proof": [
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267065,
+  "step": 33,
+  "proof": [
+   16,
+   16,
+   16
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267065,
+  "step": 34,
+  "proof": [
+   22,
+   20,
+   20
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267065,
+  "step": 35,
+  "proof": [
+   14,
+   14,
+   14
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267065,
+  "step": 36,
+  "proof": [
+   15,
+   15,
+   15
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267065,
+  "step": 37,
+  "proof": [
+   17,
+   17,
+   17
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267065,
+  "step": 38,
+  "proof": [
+   24,
+   24,
+   24
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267065,
+  "step": 39,
+  "proof": [
+   11,
+   11,
+   11
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267065,
+  "step": 40,
+  "proof": [
+   19,
+   19,
+   19
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267065,
+  "step": 41,
+  "proof": [
+   20,
+   20,
+   20
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267065,
+  "step": 42,
+  "proof": [
+   13,
+   13,
+   13
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267066,
+  "step": 38,
+  "proof": [
+   12,
+   12,
+   12
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267066,
+  "step": 39,
+  "proof": [
+   12,
+   12,
+   12
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267068,
+  "step": 32,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267068,
+  "step": 33,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267068,
+  "step": 34,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267068,
+  "step": 35,
+  "proof": [
+   9,
+   9,
+   9
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267068,
+  "step": 36,
+  "proof": [
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267068,
+  "step": 37,
+  "proof": [
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267068,
+  "step": 38,
+  "proof": [
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267068,
+  "step": 39,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267068,
+  "step": 40,
+  "proof": [
+   6,
+   6,
+   6
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267068,
+  "step": 41,
+  "proof": [
+   13,
+   13,
+   13
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267068,
+  "step": 42,
+  "proof": [
+   11,
+   11,
+   11
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267069,
+  "step": 41,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267069,
+  "step": 42,
+  "proof": [
+   9,
+   9,
+   9
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267070,
+  "step": 35,
+  "proof": [
+   6,
+   6,
+   6
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267070,
+  "step": 39,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267070,
+  "step": 40,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267070,
+  "step": 41,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267070,
+  "step": 42,
+  "proof": [
+   4,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267072,
+  "step": 33,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267072,
+  "step": 34,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267072,
+  "step": 36,
+  "proof": [
+   4,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267072,
+  "step": 41,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267072,
+  "step": 42,
+  "proof": [
+   5,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267073,
+  "step": 34,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267073,
+  "step": 39,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267074,
+  "step": 40,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267074,
+  "step": 41,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267074,
+  "step": 42,
+  "proof": [
+   5,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267076,
+  "step": 28,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267076,
+  "step": 29,
+  "proof": [
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267076,
+  "step": 30,
+  "proof": [
+   11,
+   11,
+   11
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267076,
+  "step": 31,
+  "proof": [
+   14,
+   14,
+   14
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267076,
+  "step": 32,
+  "proof": [
+   20,
+   20,
+   20
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267076,
+  "step": 33,
+  "proof": [
+   22,
+   22,
+   22
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267076,
+  "step": 34,
+  "proof": [
+   19,
+   19,
+   19
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267076,
+  "step": 35,
+  "proof": [
+   16,
+   15,
+   15
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267076,
+  "step": 36,
+  "proof": [
+   13,
+   13,
+   13
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267076,
+  "step": 37,
+  "proof": [
+   12,
+   12,
+   12
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267076,
+  "step": 38,
+  "proof": [
+   10,
+   9,
+   9
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267076,
+  "step": 39,
+  "proof": [
+   11,
+   11,
+   11
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267076,
+  "step": 40,
+  "proof": [
+   12,
+   12,
+   12
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267076,
+  "step": 41,
+  "proof": [
+   16,
+   16,
+   16
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267076,
+  "step": 42,
+  "proof": [
+   12,
+   12,
+   12
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267078,
+  "step": 33,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267078,
+  "step": 34,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267078,
+  "step": 35,
+  "proof": [
+   11,
+   11,
+   11
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267078,
+  "step": 39,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267078,
+  "step": 40,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267078,
+  "step": 41,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267078,
+  "step": 42,
+  "proof": [
+   3,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267081,
+  "step": 33,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267081,
+  "step": 34,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267081,
+  "step": 35,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267081,
+  "step": 38,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267081,
+  "step": 39,
+  "proof": [
+   4,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267081,
+  "step": 40,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267081,
+  "step": 41,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "coil",
+  "seed": 9267081,
+  "step": 42,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268075,
+  "step": 35,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268075,
+  "step": 36,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268076,
+  "step": 25,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268076,
+  "step": 26,
+  "proof": [
+   6,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268076,
+  "step": 27,
+  "proof": [
+   6,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268076,
+  "step": 28,
+  "proof": [
+   4,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268076,
+  "step": 29,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268076,
+  "step": 30,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268076,
+  "step": 31,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268076,
+  "step": 32,
+  "proof": [
+   6,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268076,
+  "step": 33,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268077,
+  "step": 26,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268077,
+  "step": 27,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268077,
+  "step": 28,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268077,
+  "step": 30,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268077,
+  "step": 31,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268077,
+  "step": 32,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268077,
+  "step": 33,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268077,
+  "step": 34,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268077,
+  "step": 35,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268077,
+  "step": 36,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268077,
+  "step": 37,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268077,
+  "step": 38,
+  "proof": [
+   2,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268077,
+  "step": 39,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268077,
+  "step": 40,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268077,
+  "step": 41,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268077,
+  "step": 42,
+  "proof": [
+   2,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268079,
+  "step": 22,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268079,
+  "step": 23,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268079,
+  "step": 24,
+  "proof": [
+   4,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268079,
+  "step": 25,
+  "proof": [
+   6,
+   6,
+   6
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268079,
+  "step": 26,
+  "proof": [
+   10,
+   9,
+   9
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268079,
+  "step": 27,
+  "proof": [
+   11,
+   7,
+   7
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268079,
+  "step": 28,
+  "proof": [
+   9,
+   9,
+   9
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268079,
+  "step": 29,
+  "proof": [
+   7,
+   6,
+   6
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268079,
+  "step": 30,
+  "proof": [
+   5,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268079,
+  "step": 31,
+  "proof": [
+   6,
+   6,
+   6
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268079,
+  "step": 32,
+  "proof": [
+   5,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268079,
+  "step": 33,
+  "proof": [
+   5,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268079,
+  "step": 34,
+  "proof": [
+   7,
+   6,
+   6
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268079,
+  "step": 35,
+  "proof": [
+   7,
+   6,
+   6
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268079,
+  "step": 36,
+  "proof": [
+   8,
+   8,
+   8
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268079,
+  "step": 37,
+  "proof": [
+   11,
+   8,
+   8
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268079,
+  "step": 38,
+  "proof": [
+   10,
+   8,
+   8
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268079,
+  "step": 39,
+  "proof": [
+   5,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268079,
+  "step": 40,
+  "proof": [
+   5,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268079,
+  "step": 41,
+  "proof": [
+   6,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268079,
+  "step": 42,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268081,
+  "step": 24,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268081,
+  "step": 25,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268081,
+  "step": 26,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268081,
+  "step": 27,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268081,
+  "step": 28,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268081,
+  "step": 29,
+  "proof": [
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268081,
+  "step": 30,
+  "proof": [
+   3,
+   3,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268081,
+  "step": 31,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268081,
+  "step": 32,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268081,
+  "step": 33,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268081,
+  "step": 34,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268081,
+  "step": 35,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268081,
+  "step": 36,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268081,
+  "step": 37,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268081,
+  "step": 38,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268081,
+  "step": 39,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268081,
+  "step": 40,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268081,
+  "step": 41,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268081,
+  "step": 42,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268082,
+  "step": 28,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268082,
+  "step": 30,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268082,
+  "step": 31,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268082,
+  "step": 32,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268082,
+  "step": 33,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268082,
+  "step": 34,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268082,
+  "step": 35,
+  "proof": [
+   2,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268082,
+  "step": 36,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268082,
+  "step": 37,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268082,
+  "step": 38,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268082,
+  "step": 40,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268082,
+  "step": 41,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268082,
+  "step": 42,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268083,
+  "step": 26,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268083,
+  "step": 27,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268083,
+  "step": 33,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268083,
+  "step": 34,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268083,
+  "step": 35,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268083,
+  "step": 36,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268083,
+  "step": 38,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268083,
+  "step": 39,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268083,
+  "step": 40,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268083,
+  "step": 41,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268083,
+  "step": 42,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268084,
+  "step": 25,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268084,
+  "step": 26,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268084,
+  "step": 32,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268084,
+  "step": 33,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268084,
+  "step": 34,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268084,
+  "step": 35,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268084,
+  "step": 36,
+  "proof": [
+   4,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268084,
+  "step": 37,
+  "proof": [
+   5,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268084,
+  "step": 38,
+  "proof": [
+   4,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268084,
+  "step": 39,
+  "proof": [
+   8,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268084,
+  "step": 40,
+  "proof": [
+   7,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268084,
+  "step": 41,
+  "proof": [
+   7,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268084,
+  "step": 42,
+  "proof": [
+   7,
+   6,
+   6
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268086,
+  "step": 25,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268086,
+  "step": 26,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268086,
+  "step": 27,
+  "proof": [
+   3,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268086,
+  "step": 28,
+  "proof": [
+   6,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268086,
+  "step": 29,
+  "proof": [
+   6,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268086,
+  "step": 30,
+  "proof": [
+   6,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268086,
+  "step": 31,
+  "proof": [
+   6,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268086,
+  "step": 32,
+  "proof": [
+   4,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268086,
+  "step": 33,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268086,
+  "step": 34,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268086,
+  "step": 35,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268086,
+  "step": 41,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268086,
+  "step": 42,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268087,
+  "step": 25,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268087,
+  "step": 26,
+  "proof": [
+   5,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268087,
+  "step": 27,
+  "proof": [
+   7,
+   6,
+   6
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268087,
+  "step": 28,
+  "proof": [
+   6,
+   6,
+   6
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268087,
+  "step": 29,
+  "proof": [
+   5,
+   5,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268087,
+  "step": 30,
+  "proof": [
+   7,
+   6,
+   6
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268087,
+  "step": 31,
+  "proof": [
+   11,
+   9,
+   9
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268087,
+  "step": 32,
+  "proof": [
+   11,
+   9,
+   9
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268087,
+  "step": 33,
+  "proof": [
+   8,
+   8,
+   8
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268087,
+  "step": 34,
+  "proof": [
+   8,
+   8,
+   8
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268087,
+  "step": 35,
+  "proof": [
+   7,
+   6,
+   6
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268087,
+  "step": 36,
+  "proof": [
+   5,
+   5,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268087,
+  "step": 37,
+  "proof": [
+   6,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268087,
+  "step": 38,
+  "proof": [
+   4,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268087,
+  "step": 39,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268087,
+  "step": 40,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268087,
+  "step": 41,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268089,
+  "step": 37,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268089,
+  "step": 38,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268089,
+  "step": 39,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268089,
+  "step": 40,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268089,
+  "step": 41,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268090,
+  "step": 31,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268090,
+  "step": 32,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268091,
+  "step": 41,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268091,
+  "step": 42,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268092,
+  "step": 40,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268092,
+  "step": 41,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268092,
+  "step": 42,
+  "proof": [
+   4,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268093,
+  "step": 34,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268094,
+  "step": 34,
+  "proof": [
+   4,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268094,
+  "step": 35,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268094,
+  "step": 36,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268094,
+  "step": 37,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268094,
+  "step": 38,
+  "proof": [
+   5,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268094,
+  "step": 39,
+  "proof": [
+   6,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268094,
+  "step": 40,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268094,
+  "step": 41,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268094,
+  "step": 42,
+  "proof": [
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268095,
+  "step": 26,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268097,
+  "step": 38,
+  "proof": [
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268097,
+  "step": 39,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268097,
+  "step": 40,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268098,
+  "step": 24,
+  "proof": [
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268098,
+  "step": 25,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268098,
+  "step": 34,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268098,
+  "step": 35,
+  "proof": [
+   4,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268098,
+  "step": 36,
+  "proof": [
+   4,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268098,
+  "step": 37,
+  "proof": [
+   4,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268099,
+  "step": 27,
+  "proof": [
+   6,
+   6,
+   6
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268099,
+  "step": 28,
+  "proof": [
+   6,
+   6,
+   6
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268099,
+  "step": 29,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268099,
+  "step": 30,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268099,
+  "step": 33,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268099,
+  "step": 34,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268099,
+  "step": 35,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268099,
+  "step": 36,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268099,
+  "step": 37,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268099,
+  "step": 38,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268099,
+  "step": 39,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268099,
+  "step": 40,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268099,
+  "step": 41,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268099,
+  "step": 42,
+  "proof": [
+   4,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268100,
+  "step": 40,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268100,
+  "step": 41,
+  "proof": [
+   2,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268100,
+  "step": 42,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268101,
+  "step": 28,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268101,
+  "step": 29,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268101,
+  "step": 30,
+  "proof": [
+   4,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268101,
+  "step": 31,
+  "proof": [
+   5,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268101,
+  "step": 32,
+  "proof": [
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268101,
+  "step": 39,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268102,
+  "step": 25,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268102,
+  "step": 26,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268102,
+  "step": 27,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268102,
+  "step": 28,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268102,
+  "step": 29,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268102,
+  "step": 30,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268102,
+  "step": 40,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268102,
+  "step": 41,
+  "proof": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268102,
+  "step": 42,
+  "proof": [
+   5,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268103,
+  "step": 38,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268103,
+  "step": 39,
+  "proof": [
+   2,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268103,
+  "step": 40,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268103,
+  "step": 41,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268104,
+  "step": 38,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268104,
+  "step": 39,
+  "proof": [
+   4,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268104,
+  "step": 40,
+  "proof": [
+   4,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268104,
+  "step": 41,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268105,
+  "step": 25,
+  "proof": [
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268105,
+  "step": 26,
+  "proof": [
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268105,
+  "step": 27,
+  "proof": [
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268105,
+  "step": 28,
+  "proof": [
+   4,
+   4,
+   4
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268105,
+  "step": 29,
+  "proof": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268105,
+  "step": 30,
+  "proof": [
+   3,
+   2,
+   2
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268105,
+  "step": 32,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268105,
+  "step": 33,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268105,
+  "step": 34,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268105,
+  "step": 40,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268105,
+  "step": 41,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268105,
+  "step": 42,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268106,
+  "step": 24,
+  "proof": [
+   2,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268106,
+  "step": 25,
+  "proof": [
+   2,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268106,
+  "step": 36,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268106,
+  "step": 37,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268106,
+  "step": 38,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268106,
+  "step": 39,
+  "proof": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "book",
+  "seed": 9268106,
+  "step": 40,
+  "proof": [
+   1,
+   0,
+   0
+  ]
+ }
+]

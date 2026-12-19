@@ -1,0 +1,276 @@
+\section{Experiments}
+\label{sec:results}
+
+The algebra suggests a sequence of increasingly severe tests.
+First keep a single incidence in view and check the clock and
+the recoil. Next introduce other contributions to the same
+reading. Finally let the returned motion determine the input to
+the next step. A mistaken impulse can then alter all subsequent
+measurements. All lengths and masses below are in
+model units. A regular unstretched grid edge has length one.
+The calculations use binary64 arithmetic. The external geometric
+checks use integers or rational numbers for acceptance.
+
+\subsection{Analytic controls}
+For each of the four grades we constructed an isolated strike with a
+known normal, point of application and time. The two translations
+included tangential slip. We randomized orientation, boost, incoming
+speed, mass, clock, restitution, sampling pitch and phase. At each
+of the clearances $0.04$, $10^{-5}$ and $10^{-7}$ there were 64
+positive and 64 negative trials per grade. Negative trials either
+depart or meet outside the finite supports. A grade was enabled
+alone in these tests so that an unintended force could be localized.
+
+Across 1,536 flights the maximum absolute clock error on positives
+was $5.14\times 10^{-15}$ of a step. Maximum velocity component errors
+were $5.13\times 10^{-9}$ for points, $3.47\times 10^{-9}$ for point--line,
+$1.34\times 10^{-15}$ for point--plane and $3.56\times 10^{-15}$ for
+line--line. The largest velocity response on a negative trial
+was zero. A second control placed four independently translating
+strikes of the same grade in one domain. Across 96 such flights the
+maximum velocity discrepancy was $1.64\times 10^{-13}$ and the maximum
+position discrepancy was $9.11\times 10^{-15}$.
+
+The boundary term was motivated by a distinct observation. On a
+parallel pair with normal speed $0.32$ and tangential speed $0.42$
+per sheet, a clearance of $0.04$ from a starting separation $0.24$
+is reached at $0.625$ of a step of length $0.5$. The raw point and
+rim response in development could divert more than one unit of
+velocity tangentially. After imposing the material conormal and
+keeping the clock separate from the finite aperture, the maximum
+absolute tangential component change was $1.38\times 10^{-6}$ across
+36 impacts at pitches $0.18,0.32,0.50$. The clock error was at most
+$6.67\times 10^{-16}$. In 72 gliding and departing controls at separation
+$0.041$, no pressure coordinate was active.
+
+\subsection{Superposition and the normal scale}
+Eight parallel sheets present four different experiments. In one
+all sheets reach the same plane at $s=0.665$. In a second,
+adjacent pairs approach one another independently. A third drives
+only the first pair. In the last, the first sheet strikes a stationary
+second sheet. In all cases the translations specify the inputs.
+No layer numbers or pairing enter the engine.
+
+\begin{table}[t]
+\caption{Eight layers. Strict projected separation along the output
+chord, out of 24 cases per spacing.}
+\label{tab:stack}
+\centering\small
+\begin{tabular}{rccr}
+\toprule
+Spacing & Fixed grid & Eq.~\eqref{eq:frame} & Max.\ relative error\\
+\midrule
+\stacktab
+\bottomrule
+\end{tabular}
+\end{table}
+
+There are six orientations and phases for each motion, with a
+unit-edge $2\times2$ panel per layer, alternating triangle winding,
+$p=0.2$ and $\delta$ equal to $10^{-6}$ times the layer spacing.
+The velocity reference is the limiting elastic, zero-clearance
+translation of equal layers. Error is the maximum component error
+relative to the peak incident layer speed. Table~\ref{tab:stack}
+also shows the sensitivity of the smallest examples to finite
+precision. The stationary layers outside the intended
+strike in the partial tests received zero velocity.
+The independent slab test certified all 96 trials in the
+normal frame and 25 on the fixed grid. For the single opposed strike, each of the six
+orientation and phase choices used exactly the same number of
+emissions across the four spacings, between 4,919 and 5,409.
+This experiment scales the motion with the gap. It does not
+establish constant cost for shrinking the gap in a fixed
+three-dimensional scene.
+
+\subsection{An opening and a patch}
+Cut the central four cells out of a $4\times4$ square mesh,
+removing the unused vertex. Translate a rotated, offset square
+patch of side one normally toward the sheet. The displacement
+over one flight is $0.528$, starting at height $0.28$. Repeat
+with precisely the same incoming patch and an intact sheet.
+Across 16 orientations the intact sheet reversed the mean normal
+velocity of the patch from $-1.65$ to at least $1.326$. In the cut
+case it traversed the opening with zero velocity change and maximum
+position error $5.56\times 10^{-17}$ relative to free flight.
+The independent audit established separation on all 32 output
+chords. This is a change in the domain of the material operator,
+with the original correspondence to each retained vertex.
+The cut is prescribed.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/opening.pdf}
+\caption{The same initial motion with the center present (top) and
+absent (bottom). The views show an additional 42-step elastic replay.
+The thin gold line follows the height of the patch center. The
+one-flight comparison in the text uses a longer interval.}
+\label{fig:open}
+\end{figure}
+
+\subsection{Unmatched panels and self-contact}
+We generated two irregular, independently triangulated panels of
+side three. The four families have aligned outlines, in-plane
+rotation and offset, independent tilts with lateral motion, and
+additional surface waves with per-node perturbations. In each case
+the time interval is chosen to carry the free endpoints through
+one another. We use $p=0.18$, $\delta=0.03$, $e=1$ and the range
+form of~\eqref{eq:normalmass}.
+
+\begin{table}[t]
+\centering\small
+\caption{Independent one-flight audit. Recoil is the median ratio of
+post- to pre-flight normal momentum of the first panel.}
+\label{tab:panels}
+\begin{tabular}{lrrr}
+\toprule
+Panel & Free crossings & Certified outputs & Recoil\\
+\midrule
+Aligned & 96 & 96 & $-1.000$\\
+Offset & 96 & 96 & $-0.939$\\
+Tilted & 96 & 96 & $-0.932$\\
+Wavy & 96 & 96 & $-0.927$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The first 256 inputs were kept out of the original construction,
+then used to compare variants. The additional 128 were generated
+after selection of the polarized implementation. Each free
+crossing has an exact witness. Each of the 384 corrected chords
+has a certificate from the independent oracle in
+Appendix~\ref{app:audit}. Over this set the maximum change of
+kinetic energy divided by the input energy was less than
+$1.4\times 10^{-6}$ in magnitude. Recoil in Table~\ref{tab:panels} describes a panel as a whole.
+Local velocities can have either sign.
+
+For self-contact we use a single continuous strip. One family
+contains two long arms joined by a narrow band. In the other the
+strip is rolled into an open cylinder with inward rim motion.
+The layers can be staggered by up to one half of an edge.
+A quarter of the rolls begin with an offset to test a passing rim.
+Each motion lasts 42 full steps with $h=0.025$, $p=0.18$,
+$\delta=0.04$, $e=1$, unit areal density, $\mu=K=40$ and
+$b=0.0005$ in~\eqref{eq:shell}.
+
+\begin{table}[t]
+\centering\small
+\caption{Self-contact audit. The field column uses the nine-scalar
+test only. Whole runs count every chord from the initial embedding.}
+\label{tab:fold}
+\begin{tabular}{lrrrr}
+\toprule
+Block & Runs & Field & Oracle & Pierced\\
+\midrule
+First, folded & 32 & 4 & 32 & 0\\
+First, rolled & 32 & 12 & 30 & 2\\
+Later, folded & 32 & 5 & 31 & 1\\
+Later, rolled & 32 & 12 & 30 & 2\\
+\midrule
+Total & 128 & 33 & 123 & 5\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The later 64 trajectories were generated after selection of the
+implementation. The independent audit found five genuine piercings.
+The first unproved chord of the nine-scalar test for each of these
+was respectively 38, 42, 32, 38 and 22. The first pierced output
+poses were 38, 42, 35, 38 and 30. The first two refer to the first
+block. Numerical agreement with a passive impulse is therefore
+insufficient to infer geometric safety.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/failure.pdf}
+\caption{A failure of the frozen law. One closing roll remains
+embedded through output 37. The exact edge--face witness at 38
+is marked. The pressure field lost its geometric certificate on
+that chord. The mechanical update continued unchanged.}
+\label{fig:failure}
+\end{figure}
+
+The nine-scalar monitor proved the local implication on 4,750
+of 5,376 chords. A successful local test assumes that its own
+starting pose is embedded. It cannot retroactively close a missing
+step. The order-two monitor raised this number to 4,847 and
+certified 43 complete runs. Order three proved four more chords
+and no more complete runs. These measurements use an independent
+pitch $0.30$ for the proof. Monitoring is optional. Its integer
+arithmetic is excluded from the timing of the mechanical map.
+
+At each output we measured the relative balance error
+\[
+ \frac{|\mathcal H_j-\mathcal H_0+\sum_{k\le j} L_k|}
+      {\mathcal H_0},
+\]
+where $L_k$ is the measured decrease across the centered pulse,
+including its strain work. The median over runs of the maximum
+error was $0.134\%$, with worst value $1.090\%$.
+The median total pulse loss was $1.91\%$ of initial energy and the
+maximum was $9.23\%$. Thus even with $e=1$ the complete method
+can dissipate energy. The maximum angular momentum residual per
+step was $3.17\times 10^{-15}$ in these model units.
+
+We repeated all 128 strips over the same duration with 84 and
+168 steps. Both refinements certified 126 trajectories. At
+168 steps all five original failures passed, but two previously
+safe strips pierced. The worst balance error fell to $0.231\%$
+and $0.057\%$, respectively. Time refinement improved the energy
+balance without giving monotone geometric safety.
+
+\subsection{The cost of retaining the second time sample}
+The dense implementation evaluates~\eqref{eq:pairfree} on every
+emitted sample, including zero point fields. The next two versions
+apply the point restriction and a Frobenius evaluation of the line
+energy. The inexpensive motion version uses~\eqref{eq:carry}, then
+two storage reductions retain 21 and 20 coefficients respectively.
+Finally Theorem~\ref{thm:exchange} restores the full endpoint
+signal and evaluates the variation at the chosen clock. The
+polarized version is the default.
+
+\begin{table}[t]
+\centering\small
+\caption{Complete step on 8,192 nodes. Seven rotating trials, A18 Pro.
+The last column gives millions of process instructions.}
+\label{tab:stage}
+\begin{tabular}{lrrr}
+\toprule
+Version & Median ms & Trial range, ms & M inst.\\
+\midrule
+\costtab
+\bottomrule
+\end{tabular}
+\end{table}
+
+On the smooth strike in Table~\ref{tab:stage} the 20-coefficient
+variant and dense implementation differed in velocity by at most
+$1.36\times 10^{-5}$ per component. On a deliberately irregular cost
+control the discrepancy reached $2.05$. An exact rational check
+found that this control already intersected at its initial pose.
+We retained it as a computational stress case and constructed
+12 additional irregular strikes with a proven positive starting
+gap. The error became larger. With the range return, the maximum
+velocity component difference reached $6.54$ and the median RMS
+difference was $0.346$. With the polarized evaluation the
+corresponding values were $1.02\times 10^{-9}$ and $2.46\times 10^{-12}$.
+The comparison is against the same law evaluated directly.
+The reference evaluates the same mechanical model, so agreement
+measures fidelity to that model.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/cost.pdf}
+\caption{Process instruction counts of the complete mechanical step.
+The small time approximation saves work but changes the response on
+the rough inputs. No oracle calls or timing of unrelated detection
+algorithms enter this comparison.}
+\label{fig:cost}
+\end{figure}
+
+Median polarized step times at 128, 512, 2,048 and 8,192 nodes
+were $0.648$, $2.533$, $11.754$ and $71.562$ ms. The 8,192-node
+case took $45.618$ ms at pitch $0.25$. The finer result is about
+$3.98$ times faster than dense evaluation on the same fine input
+and uses approximately $74\%$ fewer instructions. The comparison is
+within CONT. A Top-4 detector has a different output contract
+and lies outside this CPU comparison.

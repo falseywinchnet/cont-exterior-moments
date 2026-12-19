@@ -1,0 +1,115 @@
+\section{Reproduction and geometric audit}
+\label{app:audit}
+
+\subsection{Arithmetic domains}
+The nine-moment check rounds the stored endpoints on a lattice of
+scale $2^{20}$ and uses two units of uncertainty per coordinate.
+It covers the convex hull of the two poses of each simplex
+expanded by the uncertainty box. The preliminary axis-aligned
+raster is narrowed only by verified separating inequalities
+against that enclosure. Directions use integer components at
+most 8,192 in the reported runs. In the local support bound
+the auxiliary direction has components clamped to 65,536.
+Coordinates in the reported domain have absolute value at most 32
+before scaling. The preliminary products fit signed 64-bit
+arithmetic. Products of endpoint moments, the final area
+contractions and the positivity tests use arbitrary-precision
+integers.
+
+For a triangle write the endpoint edge pairs as $u,v$ and $w,z$.
+A single projected normal tests the Bernstein coefficients
+$u\times v$, $(u\times z+w\times v)/2$ and $w\times z$.
+Strict positivity proves immersion on the entire step.
+For endpoint uncertainty $d$ in each coordinate, each component
+of a cross product $u\times v$ has error no greater than
+$4d(\norm u_\infty+\norm v_\infty+2d)$ in integer units.
+This gives the debit in the test. When an axis or interval is
+ill-conditioned, a missing proof is recorded.
+
+For the layer study the test is even simpler. The supplied
+validation normal is rounded to a vector of integers at scale
+$2^{44}$. Dot products with positions rounded at scale $2^{48}$
+use unbounded integers. At both ends of the chord the minimum
+height on the upper layer must exceed the maximum height on
+the lower by more than the 1-norm of the integer normal. This
+proves cross-layer separation. An individual panel could still
+fold onto itself. The validation normal and
+the layer grouping are unavailable to the advance.
+
+\subsection{Independent oracle}
+The oracle cancels shared vertices as in Lemma~\ref{lem:loss} and
+enumerates disjoint subfaces. For each it forms the two endpoint
+hulls. A direction $r$ proposed in floating arithmetic is rounded
+to an integer vector with $\norm r_\infty\le2^{18}$.
+For endpoint coordinates $x$ rounded at scale $2^{17}$,
+a separation is accepted only if
+\[
+ \min_{i\in U}r^\T x_i-\max_{j\in V}r^\T x_j
+       >2\norm r_1
+\]
+over the endpoint vertices on each side. The inequality persists
+through the affine chord. It also covers the rounding of dyadic
+quarter and sixteenth points used on inconclusive chords.
+The proposal may use an iterative search or explicit supports.
+These operations are isolated from the mechanical step.
+
+To prove an actual piercing the oracle converts the stored
+coordinates to exact rationals and verifies a strict interior
+edge parameter and positive triangle barycentric coordinates.
+A separate free-flight witness brackets a sign change of the
+vertex--face determinant on a dyadic interval. Three projected
+barycentric numerators are quadratic in time. A common strict
+sign on all their Bernstein coefficients in one projection keeps
+the crossing in the triangle. A negative result from this
+witness search is inconclusive.
+
+\subsection{Numerical protocol}
+In the first panel block the base seed is 20,261,731. The later
+block uses 8,193,573. Each family increments the seed by 1,024.
+The two strip bases are 3,167,182 and 9,267,051 with a second
+offset of 1,024 for the folded geometry. Ordinary control families
+and the intermediate implementation comparisons are retained
+separately. The residual tests and data generation are included
+with the manuscript.
+
+For the timing case choose two square grids of $n\times n$ vertices
+with unit rest edges. The common height is
+$0.25\cos(0.25x)+0.12\sin(0.5y)$. Add $\pm0.035$ vertically
+and shift one sheet by $(0.23,0.14)$ horizontally after assigning
+the heights. Velocities are $\mp2$ along the vertical. Each
+timing repeats one complete step on the same input, with
+$h=0.025$, $\delta=0.04$ and $e=1$. The smooth operator and the
+mass return are included. The separate control adds $\pm0.6$
+to the heights. The irregular cost control adds independent
+height perturbations in $[-0.04,0.04]$ and velocity perturbations
+in $[-1.3,1.3]$. Edge $(1031,1032)$ already pierces face
+$(7,8,39)$ there, with zero-based indices. Its timing says
+nothing about successful recovery.
+
+The additional rough controls evaluate the height after the
+horizontal shift. The nominal separation is $0.14$.
+Both grids have interpolation error at most $0.0075$ before
+perturbation. Indeed the height Hessian has norm at most $0.03$
+and the sum of the two coordinate variances inside a unit cell
+is at most $1/2$. Taylor's formula gives the claim.
+Two perturbations of magnitude at most $0.04$ thus leave a
+strict gap of at least $0.045$.
+
+The measurements used Apple A18 Pro, Apple Clang 21, C++20,
+optimization level three and floating-point contraction disabled.
+The serial harness used Python 3.15.2 and NumPy 2.5.4. The seven
+versions were placed in cyclic order, each first once. Each
+trial included one warm-up followed by five timed batches of
+six, three, one or one advances for $n=8,16,32,64$, respectively.
+Reported values are medians of the seven batch medians. The
+process instruction counter includes the foreign call and Python
+overhead. Setup includes input topology, workspace allocation
+and reference metrics, and is excluded from repeated steps.
+For 8,192 nodes the polarized plan took a median 60.63 ms to
+construct. With the same conservative caller capacities for all
+versions it reserved 583.71 MB in decimal units. The peak grade
+used 175,306 tensor sites, 378,373 emissions and a scalar map of
+619,520 addresses. The plan stores 334,072 nonzero corner
+coordinates across all grades on that input. The allocation
+figure gives the requested storage capacity. Resident memory
+was not measured.

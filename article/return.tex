@@ -1,0 +1,225 @@
+\section{A pressure projection in material mass}
+\label{sec:return}
+
+\subsection{Splitting an observation, keeping its inertia}
+With half the lattice pitch an edge may be read twice as often.
+It would be a strange edge if it thereby became twice as heavy.
+We therefore split the mass of a corner between its readings
+before computing any impulse. This order of operations gives
+an exact test of the construction. Repeating a single resolved
+load must leave its velocity change unaltered.
+
+Let $\A$ be the addresses
+with a nonzero load. In this section all other addresses have zero
+correction. Index nonzero corner occurrences by $r$, write $i(r)$
+for the material address, $\ell(r)$ for the pressure coordinate,
+and abbreviate $\widehat g_r$ by $g_r$. Define
+\begin{equation}
+ w_r=m_i\frac{\norm{g_r}}{\sum_{r':i(r')=i}\norm{g_{r'}}},
+ \qquad (Lu)_r=u_{i(r)} .
+ \label{eq:split}
+\end{equation}
+Give the material space $\V$ and the split space $\U$ the inner
+products weighted by $m_i$ and $w_r$, respectively. A star denotes
+the adjoint in these metrics. Then $L^*L=I$ on $\V$.
+In the split space the orthogonal projection onto one normal
+per pressure coordinate is
+\begin{equation}
+ (Pz)_r=\frac{g_r}{w_r}
+ \frac{\sum_{j\in\ell(r)}g_j\cdot z_j}
+      {\sum_{j\in\ell(r)}\norm{g_j}^2/w_j}.
+ \label{eq:proj}
+\end{equation}
+Each sum is a scalar field. A return to material order uses
+$L^*z=m_i^{-1}\sum_{r:i(r)=i}w_r z_r$ at address $i$.
+
+\begin{lemma}[Unresolved work]
+Put $R=L^*PL$. Then $0\preceq R\preceq I$ and
+\begin{equation}
+ \ip{u}{(R-R^2)u}_{\V}
+ =\norm{PLu-LRu}_{\U}^2 .
+ \label{eq:variance}
+\end{equation}
+\end{lemma}
+\begin{proof}
+$P$ is an orthogonal projection and $L$ an isometry.
+Decompose $PLu$ into its projection onto $\range L$ and the
+orthogonal remainder. The projection is $LRu$.
+\end{proof}
+
+The loss is easy to see with two readings of equal mass. If
+they return velocities $a$ and $b$ to the same address, only
+their mean survives there. The squared norm lost per unit mass
+is $\norm{a-b}^2/4$. Equation~\eqref{eq:variance} is the same
+account for an arbitrary set of readings. An elastic reflection
+$I-2R$ loses twice its right side in kinetic energy.
+
+One could now ask the different pressures to agree on a velocity.
+A narrower question has a closed answer. Given one direction of
+motion $y$ that we wish to return in full, what is the smallest
+increase of $R$ that suffices?
+
+\begin{thm}[Completion of one measured direction]
+\label{thm:complete}
+Let $Z=(I-P)L$. For any $y\in\V$, let $\Pi_{Zy}$ be orthogonal
+projection onto the span of $Zy$, with $\Pi_0=0$. The operator
+\begin{align}
+ \widehat R&=R+Z^*\Pi_{Zy}Z,\label{eq:complement}\\
+ \widehat R u&=Ru+
+ \frac{\ip{Zy}{Zu}_{\U}}{\norm{Zy}_{\U}^2}(y-Ry)
+ \label{eq:application}
+\end{align}
+is a positive contraction, fixes $y$, and is unchanged on every
+$u$ for which $Zu\perp Zy$. The quotient is zero when $Zy=0$.
+It is the least self-adjoint operator in the Loewner order
+dominating $R$, bounded by $I$ and fixing $y$.
+\end{thm}
+\begin{proof}
+$Z^*Z=I-R$, proving the formula, the bound and $\widehat R y=y$.
+For minimality let $A$ meet the three stated conditions and
+$D=A-R$. Then $D\succeq0$ and $Dy=(I-R)y$. Cauchy--Schwarz in
+the semidefinite form $D$ gives, when $Zy\ne0$,
+\[
+ \ip{u}{Du}_{\V}\ge
+ \frac{\ip{u}{Dy}_{\V}^2}{\ip{y}{Dy}_{\V}}
+ =\frac{\ip{Zu}{Zy}_{\U}^2}{\norm{Zy}_{\U}^2}.
+\]
+The zero case follows from $A\succeq R$.
+\end{proof}
+
+This result concerns a frozen observation and specified $y$.
+The direction can depend nonlinearly on the current state.
+It is neither a stored deformation basis nor a condition on future
+motions. Its selection is part of the constitutive model.
+
+\subsection{Mechanical clock and angular restriction}
+There is a further difficulty with combining several readings.
+An impulse taken early in the step moves its point of application
+farther than the same impulse taken late. Different parts of the
+same piece of cloth may therefore have different moment arms.
+
+Let $\gamma$ be the time coordinate at which the state $x,v$ is
+held. For a free step $\gamma=0$. For a centered material pulse
+$\gamma=1/2$. Put
+\begin{align}
+ c_i&=m_i^{-1}\sum_{r:i(r)=i}w_r\tau_{\ell(r)},\\
+ C&=\diag(c_i),\qquad D=hP_0(\gamma I-C),\\
+ X_i&=x_i+h(c_i-\gamma)(v_i-\bar v).
+ \label{eq:moment-arm}
+\end{align}
+Here $\bar v$ is the mass mean on $\A$ and $P_0$ removes this mean.
+These formulas use the same time measure for the displacement
+and the moment arm. Write $\Gamma$ for the six rigid velocity
+fields $a+\omega\times(X_i-\bar X)$ and let
+\begin{equation}
+ P_X=I-\Gamma(\Gamma^*\Gamma)^\dagger\Gamma^*
+\end{equation}
+on the active subspace. We extend all corrections by zero outside
+it. The dagger indicates the Moore--Penrose inverse. Only the
+projected value is required.
+
+For acceleration $a=-\grad_{\V} U(x)$ define the velocity conjugate
+to the combined change of position and momentum by
+\begin{equation}
+     v_c=v-D^*a,\qquad u=P_X v_c .
+     \label{eq:conjugate}
+\end{equation}
+For a free flight set $a=0$. We can now specify the direction
+$y$ in the completion theorem. A reading has a claim on this
+direction only to the extent that its return disagrees with
+the velocity of its material address. Separate the variance
+in~\eqref{eq:variance} into contributions from individual sites,
+\begin{align}
+ d_\ell&=\sum_{r\in\ell}w_r\norm{(PLu)_r-(Ru)_{i(r)}}^2,\\
+ H_i&=\sum_{r:i(r)=i}w_r d_{\ell(r)}
+          \frac{g_r g_r^\T}{\norm{g_r}^2}.
+ \label{eq:normalmass}
+\end{align}
+Let $B$ be the block projection onto the ranges of $H_i$. Take
+\begin{equation}
+ y=\left[B-B\Gamma(\Gamma^*B\Gamma)^\dagger\Gamma^*B\right]u .
+ \label{eq:direction}
+\end{equation}
+The bracket is the orthogonal projection onto the normal
+subspace with the rigid component removed within that subspace.
+Where the split responses already agree, $d_\ell=0$. Repeated
+measurements of the same resolved event need no completion.
+A second implementation replaces each range projection by the
+positive contraction $H_i/\tr H_i$ on nonzero blocks. The resulting map generally loses idempotence.
+
+\subsection{The impulse and the chord}
+For $0\le e\le1$ the proposed change is
+\begin{equation}
+  j=-(1+e)P_X\widehat R u,\qquad \xi=D j .
+  \label{eq:impulse}
+\end{equation}
+A pulse of scale $\alpha\in[0,1]$ sends $(x,v)$ to
+$(x+\alpha\xi,v+\alpha j)$. The free advance follows the pulse
+by a drift of duration $h$. A centered advance uses the smooth
+half steps of the next section.
+
+\begin{thm}[Conservation and work]
+\label{thm:conserve}
+The pulse preserves the active center, linear momentum and angular
+momentum for every $\alpha$. It satisfies
+\begin{align}
+ \norm{\xi}_{\V}&\le h\max(\gamma,1-\gamma)\norm j_{\V},\\
+ \ip{v_c}{j}_{\V}+\tfrac12\norm j_{\V}^2
+ &\le-\frac{1-e}{2(1+e)}\norm j_{\V}^2 .
+ \label{eq:work}
+\end{align}
+\end{thm}
+\begin{proof}
+Both increments have zero mass mean. The angular increment
+is quadratic in the scale of the pulse. Its quadratic coefficient
+$\sum_i m_i\xi_i\times j_i$ vanishes because each diagonal
+term is a cross product of parallel vectors, and the mean
+correction multiplies the zero total impulse. For the linear
+coefficient we obtain
+\[
+ \sum_i m_i(x_i\times j_i+\xi_i\times v_i)
+   =\sum_i m_i X_i\times j_i=0.
+\]
+The middle equality uses $\bar v$ in~\eqref{eq:moment-arm}. Omitting
+it would fail when different material points have different clocks.
+The displacement bound is the operator norm bound on $D$.
+For $T=P_X\widehat R P_X$, $0\preceq T^2\preceq T\preceq I$.
+Insert $j=-(1+e)T v_c$ and use
+$\norm{T v_c}^2\le\ip{v_c}{T v_c}$.
+\end{proof}
+
+\begin{cor}[Isolated normal impulse]
+\label{cor:isolated}
+Consider a translating incidence in the relative interior of its
+supports with nonzero scale. Suppose its supported loads are
+copies, up to nonzero common factors, of a single balanced normal
+covector $g$ at one clock. Suppose no material address of the
+incidence carries a different pressure. In free flight the result
+is exactly
+\[
+ j_i=-(1+e)\frac{g_i}{m_i}
+       \frac{\sum_k g_k\cdot v_k}
+            {\sum_k\norm{g_k}^2/m_k}.
+\]
+The assertion holds simultaneously for disjoint incidences meeting
+the same hypotheses and constituting the entire active set.
+\end{cor}
+\begin{proof}
+The mass fractions assigned to copies of the same covector are
+identical at every incident address. They cancel between numerator,
+inertia and adjoint in~\eqref{eq:proj}. All split results therefore
+agree and $y=0$. The foot lemma implies the pressure acts through
+two points on one normal at the common clock. Its net force and
+torque vanish there. The constant shift of the moment arm within
+this incidence leaves the torque zero. Hence $P_X$ acts identically
+on its mass-dual direction. Here the isolated loads comprise
+the active set, so no other completion or angular correction
+contributes to this direction. The position at the end is
+$x_i+h v_i+h(1-c_i)j_i$ since each incidence balances independently.
+\end{proof}
+
+With unresolved simultaneous responses, $P_X$ and the scalar
+coefficient in~\eqref{eq:application} are shared across the
+active set. They can couple distant regions. Inactive labels
+receive no impulse. We make no general assertion of strictly local
+independence or of unilateral impulses at every corner.

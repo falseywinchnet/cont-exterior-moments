@@ -1,0 +1,91 @@
+\section{Arithmetic and storage}
+\label{app:implementation}
+
+\subsection{Evaluation sequence}
+The native implementation uses the following dependency order.
+For an ordered moment $U$ its adjoint action always uses the
+transpose appropriate to the active time slot in
+Theorem~\ref{thm:polar}. The current-pose derivative counts both
+occurrences in an equal family.
+
+\begin{enumerate}
+\item Evaluate the first smooth half step if present. Make the
+free marks, the frame and the componentwise travel ranges.
+\item Form the four material stencils by raster spans. Process
+one grade at a time, reusing the scalar address map and the
+coefficient workspace.
+\item Accumulate the fields at the two ends. Measure $A,B,H$,
+then the pressure clock. For lines, keep $W_i(0),W_i(1)$ in
+material order. The second spatial operation accumulates the
+moment at this clock and applies~\eqref{eq:pullb}.
+\item Evaluate~\eqref{eq:foot}--\eqref{eq:load}. Retain nonzero
+differentials in material order, with one material address and one
+scalar pressure coordinate per record. The pressure coordinate has
+no links back to any source.
+\item Split the inertias and compute $u$. Apply $R$ once to $u$,
+measure the variance, form $y$, and apply $R$ to $y$ using
+the same coefficients. Contract~\eqref{eq:application} and impose
+the rigid restriction. The second action evaluates the closed
+formula. It does not update the geometry or estimate a new contact.
+\item Evaluate the material upper bound and complete the
+advance. Return positions, velocities and work diagnostics.
+\end{enumerate}
+
+Let $n$ count the material vertices and simplices, $V$ the number
+of rectangular grid addresses, $L$ the raster lines visited,
+$S$ the number of stencil entries and $C$ the number of returned
+corner coordinates. For the bounded set of grades the work is
+$O(n+V+L+S+C)$ with the usual unit-cost real operations. The
+dimension of the largest rigid system is six. If $D$ samples carry
+coefficients, the live storage is $O(n+V+D+S+C)$. The page at a
+spatial address indexes a fixed-width tensor whose size is
+independent of the local population. The code uses a dense
+scalar page map. It pays for empty space when clearing that map.
+The collocated restriction still traverses the geometric spans
+of the projected source. A stencil count alone is not a cost
+measure.
+
+The source order of each linear accumulation is irrelevant in real
+arithmetic. The implementation fixes a serial order for testing.
+Data-parallel segment reductions may change rounding. There is
+no work term proportional to the number of pair combinations at
+a site. A large element or step can still cover many sites, and an
+arbitrarily large empty bounding volume can dominate. The stated
+work bound is conditional on the size of the measured support.
+
+\subsection{Thresholds and failures}
+The numerical input has finite coordinates, positive mass, positive
+clearance and $0\le e\le1$. The C interface validates capacities
+and bounds before publishing outputs. On failure it returns a
+status, preserves the output arrays and allows the workspace to
+be reused. Input topology, preallocation and frame acquisition
+are separate from the mathematical rank bound.
+
+The squared signal $A$ can be a cancellation among large terms.
+For each emitted simplex of dimension $k$ let $r$ be the maximum
+corner radius about the sample at either endpoint. Accumulate
+$L_j=\sum r^{2k}$ and $U_j=\sum r^{2k+2}$ in each family $j$.
+The implementation requires
+\[
+        A>2^{-45}(L_1U_2+L_2U_1).
+\]
+This numerical rank convention has no proved rounding-error
+enclosure. It suppresses roundoff at an incident star, whose
+exact signal vanishes. It can also suppress a sufficiently small
+true signal. Further cutoffs are $10^{-9}H_\tau$ for opposing
+capacity, $10^{-10}H_\tau$ for a corner before normalization and
+$10^{-22}$ relative to the sum of the incoming and projected
+split squared speeds for variance. The completion quotient is
+zero for $\norm{Zy}^2\le10^{-23}\norm u^2$. The three-dimensional
+range uses pivoted elimination with a relative trace threshold
+$10^{-9}$. Small rigid systems use a $10^{-12}$ diagonal scale.
+The program rejects collapsed smooth faces with $J_f\le10^{-10}$.
+Small divisor floors, raster tolerances and all dimensional input
+limits appear in the accompanying implementation. Unit changes
+at extreme scales require care.
+
+The position and momentum arrays are separate. No order of the
+output array encodes a spatial order. The mesh constructor derives
+edges and the free rim by signed incidence on the input vertex
+indices. Changing a cut requires updating this material operator.
+For a moving mesh of fixed connectivity the setup is reusable.
