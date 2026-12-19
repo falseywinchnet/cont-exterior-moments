@@ -1,13 +1,12 @@
 \section{Time as a transported variable}
 \label{sec:transport}
 
-Imagine first that only one point and one plane write to the
-register. Place the point at height $d_0>0$, let it end at signed
-height $d_1$, and translate the plane without turning it.
-The ratio $B/A$ is exactly $d_1/d_0$. Neither the area used to
-represent the plane nor the length unit affects this ratio.
-A clock for a finite clearance requires one more reading to
-restore the unit of length. The translation derivative supplies it.
+For a point translating relative to a plane, let $d_0>0$
+and $d_1$ be the initial and terminal signed heights. The
+ratio $B/A$ equals $d_1/d_0$ independently of the area scale
+of the plane. Specifying a finite clearance requires the
+corresponding length scale. The translation derivative
+supplies it directly.
 
 \subsection{Signed grades}
 Write $\delta>0$ for the desired normal clearance. For a sample set
@@ -54,10 +53,9 @@ Section~\ref{sec:sites} considers how to keep this motion visible
 by choosing the scale of a measurement.
 
 \subsection{An error bound for deformation}
-Even with only one incidence there is another source of error.
-A turning plane changes the height nonlinearly. The two readings
-are exact at the ends of a flight. What can the straight line
-between them tell us about the interior? A scalar residual on a
+Deformation introduces a separate error. The secant through
+the two exact endpoint readings need not agree with the
+interior of the trajectory. A scalar residual on a
 moving face or two moving lines is a signed determinant of three
 relative vectors $b_k+t c_k$. Write it as
 $r(t)=r_0+t r_1+t^2r_2+t^3r_3$.

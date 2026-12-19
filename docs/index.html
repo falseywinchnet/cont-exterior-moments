@@ -3,126 +3,186 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Contact from Transported Exterior Moments · CONT</title>
-  <meta name="description" content="An experiment in contact without a partner search. Read the technical paper, rotate the recorded motions, and examine the crossing that the pressure missed.">
-  <meta name="theme-color" content="#f7f5ee">
-  <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="paper.css">
-  <script src="traces.js" defer></script>
-  <script src="replay.js" defer></script>
+  <meta name="author" content="Anonymous">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Continual Observable Node Transport (CONT) is a numerical contact integrator for deformable triangle meshes. Technical preprint, C++20 implementation, recorded motion and experimental results.">
+  <title>Contact from Transported Exterior Moments | Continual Observable Node Transport</title>
+  <link rel="icon" href="icon.svg?v=2" type="image/svg+xml">
+  <link rel="stylesheet" href="paper.css?v=2">
+  <script src="traces.js?v=2" defer></script>
+  <script src="replay.js?v=2" defer></script>
 </head>
 <body id="top">
-  <header class="mast wrap">
-    <a class="mark" href="#top" aria-label="CONT home"><img src="icon.svg" width="40" height="40" alt="">CONT</a>
-    <nav aria-label="Article">
-      <a href="#method">Method</a>
-      <a href="#record">Evidence</a>
-      <a href="https://github.com/falseywinchnet/cont-exterior-moments">Source <span aria-hidden="true">↗</span></a>
-    </nav>
+  <header>
+    <div class="mast wrap">
+      <a class="wordmark" href="#top"><strong>CONT</strong><span>Continual Observable Node Transport</span></a>
+      <nav aria-label="Sections">
+        <a href="#abstract">Abstract</a>
+        <a href="#experiments">Experiments</a>
+        <a href="#reproduction">Implementation</a>
+      </nav>
+    </div>
   </header>
   <main class="wrap">
-    <div class="lead" id="replay">
-      <section class="intro">
-        <div class="eyebrow edition"><span>Research exhibit</span> <span>December 2026</span></div>
-        <h1>Contact from Transported <em>Exterior Moments</em></h1>
-        <p class="standfirst">Bring the ends of a strip together. Their average velocity can vanish at the very instant they need to push apart. What must a measurement keep to return the force?</p>
-        <a class="paper" href="paper.pdf">Read the paper <span aria-hidden="true">↗</span></a>
-        <a class="source" href="https://github.com/falseywinchnet/cont-exterior-moments/archive/refs/heads/main.zip">Download source <span aria-hidden="true">↓</span></a>
-        <p class="meta">Technical preprint · 16 pages · C++20 and Python</p>
-      </section>
-      <figure id="cont-film" aria-labelledby="figure-title">
-        <figcaption id="figure-title" class="sr-only">Recorded 3D trajectories from the exterior-moment experiment</figcaption>
-        <div class="ct-choice">
-          <label>Experiment
-            <select id="ct-case">
-              <option value="closing">01 &nbsp; Closing roll</option>
-              <option value="return">02 &nbsp; Folded strip</option>
-              <option value="impact">03 &nbsp; Panel strike</option>
-              <option value="window">04 &nbsp; Cut opening</option>
-              <option value="stack">05 &nbsp; Eight layers</option>
-              <option value="failure">06 &nbsp; Missed crossing</option>
-            </select>
-          </label>
-          <label id="ct-view-label">View
-            <select id="ct-view">
-              <option value="angle">Oblique</option><option value="side">Profile</option><option value="top">From above</option>
-            </select>
-          </label>
-          <label id="ct-hole-label" hidden>Membrane
-            <select id="ct-hole"><option value="intact">Intact</option><option value="aperture">Open</option></select>
-          </label>
-          <label id="ct-stack-label" hidden>Spacing
-            <select id="ct-stack"><option value="scaled">From motion</option><option value="fixed">Fixed</option></select>
-          </label>
-          <label id="ct-detail-label" hidden>View
-            <select id="ct-detail"><option value="detail">At contact</option><option value="whole">Whole roll</option></select>
-          </label>
+    <article>
+      <div class="title">
+        <p class="meta">Computational mechanics <span>Technical preprint</span> December 2026</p>
+        <h1>Contact from Transported Exterior Moments</h1>
+        <p class="lead">A single-step contact integrator for deformable triangle meshes</p>
+        <div class="resources">
+          <a href="paper.pdf?v=2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h10l5 5v15H5zM14 2v6h6M9 13h7M9 17h5"/></svg>Paper <small>PDF, 16 pp.</small></a>
+          <a href="https://github.com/falseywinchnet/cont-exterior-moments"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 6-6 6 6 6M17 6l6 6-6 6M14 3l-4 18"/></svg>Source code</a>
+          <a href="https://github.com/falseywinchnet/cont-exterior-moments/tree/main/evidence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M8 17v-6M13 17V5M18 17V9"/></svg>Experimental data</a>
+          <a href="https://github.com/falseywinchnet/cont-exterior-moments/archive/refs/heads/main.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 15v6h16v-6"/></svg>Archive <small>ZIP</small></a>
         </div>
-        <div class="ct-theatre">
-          <div class="ct-swatches" aria-hidden="true">
-            <i style="color:var(--stage)"></i><i style="color:var(--ink)"></i>
-            <i style="color:var(--blue)"></i><i style="color:var(--copper)"></i>
-            <i style="color:var(--muted)"></i><i style="color:var(--hit)"></i>
-            <i style="color:var(--faint)"></i>
+      </div>
+      <figure class="plate" aria-label="Three recorded stages of contact between elastic panels">
+        <div class="triptych">
+          <div>
+            <img src="panel-0.png" alt="Initially separated triangle meshes approaching in the normal direction." width="1360" height="632">
+            <img src="section-0.svg" alt="The initial transverse section shows two parallel sheets." width="340" height="58">
+            <span><b>(a)</b> Initial state, <i>t</i> = 0</span>
           </div>
-          <canvas id="ct-stage" aria-label="Open strip closing on itself. Drag to change the view." aria-describedby="ct-note"></canvas>
-          <div class="ct-gesture" id="ct-gesture">Drag to rotate</div>
-        </div>
-        <div class="ct-controls">
-          <button type="button" id="ct-run">Play</button>
-          <div class="slider">
-            <div class="ct-reading"><label for="ct-time" id="ct-index">Step 9 / 42</label><span id="ct-elapsed"></span></div>
-            <input id="ct-time" min="0" max="42" value="9" step="1" type="range">
+          <div>
+            <img src="panel-44.png" alt="The two meshes during contact." width="1360" height="632">
+            <img src="section-44.svg" alt="The two central sections approach with a narrow gap remaining." width="340" height="58">
+            <span><b>(b)</b> Contact, <i>t</i> = 0.55</span>
+          </div>
+          <div>
+            <img src="panel-96.png" alt="Deformed sheets separating after the impact." width="1360" height="632">
+            <img src="section-96.svg" alt="After rebound the two sections curve away from each other." width="340" height="58">
+            <span><b>(c)</b> Rebound, <i>t</i> = 1.20</span>
           </div>
         </div>
-        <div class="ct-readout"><span id="ct-result"></span><span id="ct-measure"></span></div>
-        <p id="ct-note">The two colors follow the free edges of a single strip.</p>
-        <div class="sr-only" id="ct-live" role="status" aria-live="polite"></div>
-        <noscript>The 3D replay needs JavaScript. The paper includes the measured poses and the complete geometric audit.</noscript>
+        <figcaption><b>Figure 1.</b> Dynamic contact between two elastic sheets with different triangulations, 140 vertices and 216 faces in total. The lower traces are sections at <i>y</i> = 0. All three states use the same camera and scale. CONT computes a single pressure field at each step (<i>h</i> = 1/80) without searching for contact partners. <a href="#impact">Recorded trajectory</a></figcaption>
       </figure>
-    </div>
 
-    <section class="chapter" id="method">
-      <div><div class="eyebrow"><span>01</span> The operator</div><h2>What survives <br>the sum?</h2></div>
-      <div class="copy">
-        <p>Each point of the sheet keeps its own position, velocity and mass. In a fold, several points may write to the same measurement. The question is what to add.</p>
-        <p>Take a plane through a point <i>a</i> with normal <i>n</i>. Write its four coordinates as <i>π</i> = (<i>n</i>, −<i>n</i> · <i>a</i>). Each plane contributes one outer product to a register <i>M</i>. A point <i>p</i> can then read the sum of squared height numerators in a single quadratic form.</p>
-        <div class="formula" role="math" aria-label="M equals the sum of pi f times its transpose. p bar transpose M p bar equals the sum of the squared height numerators.">
-          <span>M = ∑<sub>f</sub> π<sub>f</sub> π<sub>f</sub><sup>T</sup></span>
-          <span>p̄<sup>T</sup> M p̄ = ∑<sub>f</sub> (p̄<sup>T</sup> π<sub>f</sub>)<sup>2</sup></span>
+      <div class="summary" id="abstract">
+        <section>
+          <h2>Abstract</h2>
+          <p>We present an implementation of <strong>Continual Observable Node Transport (CONT)</strong> for contact and self-contact in triangulated elastic surfaces. The integrator advances vertex positions and velocities without constructing a list of interacting primitives.</p>
+          <p>Vertices, edges and faces deposit polarized exterior moments of their motion into a common field. Differentiation of the same field returns a pressure distribution to the material vertices. A mass-weighted projection conserves linear and angular momentum. A bound on strain work controls the energy change across the pressure correction.</p>
+          <p>The paper derives the minimum dimension of two additive line measurements and a sufficient condition for geometric separation along a linear trajectory. The latter condition is independent of the mechanical work bound.</p>
+        </section>
+        <section class="results">
+          <h2>Geometric validation</h2>
+          <table>
+            <caption class="sr-only">Independent audit of the trajectories reported in the paper</caption>
+            <thead><tr><th>Test family</th><th>Runs</th><th>Separated</th></tr></thead>
+            <tbody>
+              <tr><th>Panel, single flight</th><td>384</td><td>384</td></tr>
+              <tr><th>Folded strip</th><td>64</td><td>63</td></tr>
+              <tr><th>Rolled strip</th><td>64</td><td>60</td></tr>
+            </tbody>
+          </table>
+          <p class="caption">Tables III and IV. The panel count covers single-flight trials. A strip run requires separation on all 42 chords. The independent audit found five piercings despite the work bound.</p>
+          <a href="#failure">Failure case, step 38</a>
+        </section>
+      </div>
+
+      <section id="method" class="section">
+        <h2>Formulation</h2>
+        <div class="columns">
+          <div>
+            <h3>Polarized exterior products</h3>
+            <p>For a point <i>p</i> write <i>u</i> = (<i>p</i>, 1). The plane through <i>a</i> with normal <i>n</i> has dual coordinates <i>v</i> = (<i>n</i>, −<i>n</i> · <i>a</i>). For two lines, the corresponding coordinates are the tangent and its moment, with the two blocks interchanged in the dual.</p>
+            <p>At a sampling location let <i>R</i><sub>ij</sub>(<i>t</i>) = <i>u</i><sub>i</sub>(<i>t</i>)<sup>T</sup><i>v</i><sub>j</sub>(<i>t</i>). The polarized sum factors into two independent reductions.</p>
+            <div class="equation" aria-label="S of t is the sum of R at the start times R at t, also the Frobenius product of U and V.">
+              <div><i>S</i>(<i>t</i>) = ∑<sub>ij</sub> <i>R</i><sub>ij</sub>(0) <i>R</i><sub>ij</sub>(<i>t</i>)</div>
+              <div>= ⟨<i>U</i>(<i>t</i>), <i>V</i>(<i>t</i>)⟩<sub>F</sub></div>
+            </div>
+            <p>Here <i>U</i>(<i>t</i>) = ∑<sub>i</sub> <i>u</i><sub>i</sub>(0) <i>u</i><sub>i</sub>(<i>t</i>)<sup>T</sup>, with the same construction for <i>V</i>. The number of entries in either moment matrix is independent of the number of contributors at that location.</p>
+          </div>
+          <div>
+            <h3>Representation and mechanical return</h3>
+            <p>The squared line observable requires 20 independent scalar measurements. Its translation axis requires 14. Under affine vertex motion, 18 additional mixed coefficients carry the axis to the end of the interval.</p>
+            <p>Once the pressure time is known, the first moment of the variation distributes the load to the segment endpoints. Each vertex divides its mass among its nonzero pressure coordinates. The resulting projection gives a closed impulse formula.</p>
+            <p>Opposing motions can cancel in a signed measurement even when the pressure dissipates energy. The geometric test in Section VIII therefore examines the entire chord separately.</p>
+            <a href="paper.pdf?v=2#page=3">Dimension bounds and proofs, p. 3</a>
+          </div>
         </div>
-        <p>Hold one factor at the beginning of a flight and move the other. A passage through the plane changes the sign of their product. Differentiating the same sum gives an impulse direction at each material address, even though the register holds no list of spatial partners.</p>
-        <p>Continual Observable Node Transport (CONT) uses this exchange between material and measurement to advance the sheet. The paper develops the analogous calculation for lines, locates the pressure on a finite segment and accounts for its work.</p>
-      </div>
-    </section>
-    <section class="chapter" id="record">
-      <div><div class="eyebrow"><span>02</span> The experiment</div><h2>Where the <br>signal fails</h2></div>
-      <div class="copy">
-        <p>On step 38 of one closing roll, the pressure impulse reduces mechanical energy by 0.00953 model units. An edge still passes through a face. Move from step 37 to 38 in the recorded failure to see the first piercing.</p>
-        <a class="inspect" href="#failure">Inspect step 38 <span aria-hidden="true">↗</span></a>
-        <table>
-          <caption>Independent geometric audit of the published experiment</caption>
-          <thead><tr><th>Motion</th><th>Tested</th><th>Separated</th><th>Pierced</th></tr></thead>
-          <tbody><tr><th>Panel strikes</th><td>384</td><td>384</td><td>0</td></tr>
-          <tr><th>Folded strips</th><td>64</td><td>63</td><td>1</td></tr>
-          <tr><th>Rolled strips</th><td>64</td><td>60</td><td class="loss">4</td></tr></tbody>
-        </table>
-        <p class="small">The independent check examines straight paths between successive saved poses. A strip counts as separated only if all 42 steps pass. The motion is complete before the audit begins.</p>
-        <p>Time resolution helped, with a qualification. At 168 steps the five original failures passed, while two other runs pierced. Bounding the work of the impulse and proving geometric separation remain distinct engineering problems.</p>
-      </div>
-    </section>
-    <section class="chapter" id="reproduce">
-      <div><div class="eyebrow"><span>03</span> Replication</div><h2>Run the <br>experiment</h2></div>
-      <div class="copy">
-        <p>The repository includes the C++20 implementation, the Python and NumPy reference calculations, the saved trajectories and the LaTeX manuscript. From the extracted source directory, run</p>
-        <pre><code>sh build.sh
+      </section>
+
+      <section id="experiments" class="section">
+        <h2>Recorded experiments</h2>
+        <figure id="cont-film" aria-labelledby="figure-title">
+          <div class="stage-group">
+            <div class="ct-theatre">
+              <div class="ct-swatches" aria-hidden="true">
+                <i style="color:var(--stage)"></i><i style="color:var(--ink)"></i>
+                <i style="color:var(--blue)"></i><i style="color:var(--copper)"></i>
+                <i style="color:var(--muted)"></i><i style="color:var(--hit)"></i>
+                <i style="color:var(--rule)"></i>
+              </div>
+              <canvas id="ct-stage" aria-label="3D mesh trajectory. Drag to rotate." aria-describedby="ct-note"></canvas>
+              <span id="ct-gesture">Drag to rotate</span>
+            </div>
+            <div class="ct-controls">
+              <button type="button" id="ct-run">Play</button>
+              <div class="slider">
+                <div class="ct-reading"><label for="ct-time" id="ct-index">Step</label><span id="ct-elapsed"></span></div>
+                <input id="ct-time" type="range" min="0" max="96" value="44" step="1">
+              </div>
+            </div>
+          </div>
+          <figcaption>
+            <div class="ct-choice">
+              <label>Experiment
+                <select id="ct-case">
+                  <option value="impact">Panel impact</option><option value="closing">Rolled strip</option>
+                  <option value="return">Folded strip</option><option value="window">Cut membrane</option>
+                  <option value="stack">Eight layers</option><option value="failure">Piercing</option>
+                </select>
+              </label>
+              <label id="ct-view-label">View
+                <select id="ct-view"><option value="angle">Oblique</option><option value="side">Profile</option><option value="top">Plan</option></select>
+              </label>
+              <label id="ct-hole-label" hidden>Membrane
+                <select id="ct-hole"><option value="intact">Intact</option><option value="aperture">Open</option></select>
+              </label>
+              <label id="ct-stack-label" hidden>Spacing
+                <select id="ct-stack"><option value="scaled">Adaptive</option><option value="fixed">Fixed</option></select>
+              </label>
+              <label id="ct-detail-label" hidden>View
+                <select id="ct-detail"><option value="detail">Section</option><option value="whole">Full mesh</option></select>
+              </label>
+            </div>
+            <h3 id="figure-title">Recorded trajectory</h3>
+            <p id="ct-note"></p>
+            <dl class="metrics">
+              <div><dt>Vertices / faces</dt><dd id="ct-size"></dd></div>
+              <div><dt id="ct-k1">Active pressure coordinates</dt><dd id="ct-v1"></dd></div>
+              <div><dt id="ct-k2">Pulse energy loss</dt><dd id="ct-v2"></dd></div>
+              <div><dt id="ct-k3">Peak velocity change</dt><dd id="ct-v3"></dd></div>
+            </dl>
+            <p class="outcome"><strong id="ct-result"></strong><span id="ct-measure"></span></p>
+            <a id="ct-data" href="https://github.com/falseywinchnet/cont-exterior-moments/tree/main/show/data">Trajectory data</a>
+          </figcaption>
+          <div class="sr-only" id="ct-live" role="status" aria-live="polite"></div>
+        </figure>
+        <noscript>The recorded views require JavaScript. All figures and results are available in the manuscript.</noscript>
+        <p class="caption">The display reads stored three-dimensional vertex coordinates. The eight-layer experiment interpolates one measured chord and magnifies depth by a factor of 20. All other sequences show the recorded output poses at integer steps.</p>
+      </section>
+
+      <section id="reproduction" class="section">
+        <h2>Implementation and reproducibility</h2>
+        <div class="columns">
+          <div>
+            <p>The reference implementation uses C++20 for the mechanical step and Python with NumPy for the independent geometric audit. The archive includes the original poses, experimental measurements, source of the figures and LaTeX manuscript.</p>
+            <pre><code>sh build.sh
 python3 -B demo.py --check
 python3 -B verify.py</code></pre>
-        <p class="small">The example generates the motion before asking the independent verifier to examine it. The replay above uses saved coordinates. Its views change the camera only.</p>
-        <a class="inspect" href="https://github.com/falseywinchnet/cont-exterior-moments#reproduction">Reproduction notes <span aria-hidden="true">↗</span></a>
-      </div>
-    </section>
+          </div>
+          <div class="links">
+            <a href="https://github.com/falseywinchnet/cont-exterior-moments/tree/main/native">Native integrator <span>C++20</span></a>
+            <a href="https://github.com/falseywinchnet/cont-exterior-moments/tree/main/checks">Independent verification <span>Python</span></a>
+            <a href="https://github.com/falseywinchnet/cont-exterior-moments/tree/main/show/data">Simulation trajectories <span>NumPy</span></a>
+            <a href="https://github.com/falseywinchnet/cont-exterior-moments/tree/main/article">Manuscript source <span>LaTeX</span></a>
+          </div>
+        </div>
+      </section>
+    </article>
   </main>
-  <footer class="wrap"><span>Continual Observable Node Transport</span><a href="#top">Back to top ↑</a></footer>
+  <footer class="wrap"><span>Contact from Transported Exterior Moments · December 2026</span><a href="#top">Back to top</a></footer>
 </body>
 </html>

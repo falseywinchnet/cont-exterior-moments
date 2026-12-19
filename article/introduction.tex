@@ -1,85 +1,81 @@
-\section{What must survive superposition?}
+\section{Contact as a material field}
 
-\IEEEPARstart{B}{ring} the ends of a strip toward one another, as
-in Fig.~\ref{fig:strip}. Each end has a definite material velocity.
-If a measuring instrument reports the amount of cloth in a small
-region and its mean velocity, the instrument can give the same
-reading for two approaching ends as for two ends at rest. Yet one
-would like to stop the approach and leave the resting strip alone.
+\IEEEPARstart{C}{ontinual} Observable Node Transport (CONT) is a
+method for computing mechanical response from additive
+measurements of motion. We develop its application to contact
+between triangulated surfaces and to self-contact within a
+single deforming sheet. The result of the calculation is a
+change of material state. Each step combines two elastic
+half steps with one pressure evaluation.
 
-This is a difficulty with the choice of a measurement. Enlarging
-the number of regions helps until two motions again fall within
-one region. Let us keep the region fixed for a moment and consider
-what else the instrument might report.
+In a conventional contact formulation a set of interacting
+features supplies both the geometry of a constraint and the
+addresses at which its reaction is applied. The two functions
+can be separated. A finite set of exterior moments carries the
+geometry needed for a collective pressure law. The adjoint of
+the measurement returns that pressure to the vertices which
+contributed to it. The input mesh supplies material incidence
+throughout the calculation.
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\linewidth]{figures/strip.pdf}
-\caption{One open strip closing on itself. Color follows a material
-coordinate. The approaching edges retain their own masses and
-velocities throughout the motion.}
+\caption{Self-contact of an open triangular strip. Color indexes
+the material coordinate. The two rims first contribute to an
+active pressure field on step 34 of the recorded advance.}
 \label{fig:strip}
 \end{figure}
 
-\subsection{An elementary instrument}
+\subsection{Exterior moments and their variation}
 
-Suppose that a point $p$ lies among several planes. Write
-$\bar p=(p,1)$ and represent the plane through $a$ with normal $n$
-by $\pi=(n,-n\cdot a)$. The number $\bar p^\T\pi$ is the signed
-height of the point when $n$ has unit length. A plane may
-therefore contribute its dyad to a common register,
+Consider a point $p$ and a family of planes through points
+$a_f$ with normals $n_f$. In homogeneous coordinates
+$\bar p=(p,1)$ and $\pi_f=(n_f,-n_f\cdot a_f)$, the sum
+of squared height numerators factors as
 \begin{equation}
  M=\sum_f\pi_f\pi_f^\T,\qquad
  \sum_f(\bar p^\T\pi_f)^2=\bar p^\T M\bar p .
  \label{eq:opening}
 \end{equation}
-Any number of points can subsequently read this register. In
-particular a displacement $\dif p$ changes the right side by
-$2(M\bar p)_{1:3}\cdot\dif p$. The register that reports the
-sum has also told us how the point can change it.
+The variation under $\dif p$ is
+$2(M\bar p)_{1:3}\cdot\dif p$. Conversely, the variation at
+each plane is obtained by contracting its differential against
+$\sum_p\bar p\bar p^\T$. The two reductions may be performed
+independently, with no plane index transmitted to a point or
+point index transmitted to a plane.
 
-There is a second reading of the same experiment. Let the points
-deposit $\sum_p\bar p\bar p^\T$ and vary a plane. Now the
-individual plane can read the change due to each of its own
-material coordinates. The two calculations differentiate a
-single quantity. Between them they assign the action and reaction
-without transmitting the name of any opposing element.
+For a dynamic law, replace the two identical factors of the
+quadratic by measurements at different times. The resulting
+polarization distinguishes approach from separation in a
+translating incidence. In particular, equal and opposite
+velocities can cancel in a spatial mean while the polarized
+measurement retains their relative motion. With several
+contributions the signed products themselves can cancel.
+This loss of information limits the geometric inferences
+that can be drawn from the pressure.
 
-Squaring has suppressed orientation. It has also suppressed a
-useful distinction. A point an inch above a plane now looks the
-same as one an inch below it. To measure a passage through the
-plane we can keep the first factor of the square at the beginning
-of the motion and carry the second along with the material.
-The product becomes negative on a passage. This modest change,
-and the fact that it commutes with the two readings, are the
-starting points of the paper.
+\subsection{Contributions}
 
-\subsection{The proposed step}
+We derive a finite-dimensional representation for both
+the pressure and its differential. For arbitrary affine
+lines the static squared observable requires exactly
+twenty linear measurements. Its translation axis requires
+fourteen. For affine motion an additional eighteen
+coefficients give the time evolution of this axis.
+The pressure clock can therefore be determined before
+evaluating the moment that distributes force between
+the endpoints of a segment.
 
-We call this arrangement \emph{Continual Observable Node
-Transport} (CONT). A node in the observation is a linear
-measurement, such as one entry of $M$. The material vertices
-carry the persistent state. In the present realization their
-motion writes spatial registers afresh at each advance. The
-number of contributors to a register is unrestricted.
-
-We shall require that the mechanical step remain executable when
-all procedures for discovering a spatial partner are removed.
-In particular the step has no correspondence between opposite
-faces of a fold, no ordering of layers and no list of approaching
-pairs. This requirement leaves quite substantial work to do.
-Section~\ref{sec:sites} constructs the registers from the moving
-simplices and accounts for their support.
-
-Two further questions arise as soon as the instrument is used
-to exert a force. Where on a \emph{finite} piece of cloth should
-the force act? And if the same piece contributes to several
-registers, how much of its inertia may each one use? We answer
-the first question by carrying the first moment of the variation
-and the second by splitting the mass in the return map. The
-result is a single pressure pulse with a bound on its work.
-We then ask how much of the motion can be certified geometrically.
-The last question will bring us back to the two ends of the strip.
+The return uses an orthogonal projection after splitting
+the inertia of each vertex among its observations.
+We derive its dissipation, its least positive completion
+on one measured direction and a finite bound on strain
+work. We also give a separate sufficient test for the
+absence of intersections on a complete chord. Each
+calculation uses the current material geometry without
+a prescribed pairing of layers or a depth order.
+Section~\ref{sec:sites} accounts for construction of the
+sampling domain and the acquisition of its coefficients.
 
 \subsection{Relation to other formulations}
 

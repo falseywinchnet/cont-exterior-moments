@@ -13,8 +13,10 @@ for name in ('impact','closing','return','intact','aperture','failure'):
     s=d['history']
     if name in ('closing','failure'):x=x[:,:,[0,2,1]]
     mesh=dict(n=len(x[0]),k=int(d['k']),m=len(x)-1,h=float(d['h']),f=d['t'].tolist(),p=code(x),
-        uv=np.round(d['rest'][:,:2],5).tolist(),pressure=np.flatnonzero(np.r_[0,s[:,5]]).tolist(),
-        jump=np.round(np.r_[0.,s[:,3]],5).tolist())
+        uv=np.round(d['rest'][:,:2],5).tolist(),
+        jump=np.r_[0.,s[:,3]].tolist(),
+        calls=np.r_[0,s[:,5]].astype(int).tolist(),
+        loss=np.r_[0.,s[:,2]].tolist(),energy=np.r_[s[0,0],s[:,1]].tolist())
     if name=='failure':
         p,q=x[38,[11,12]]
         a,b,c=x[38,[10,21,20]]
@@ -26,6 +28,6 @@ for i,name in enumerate(('fixed','scaled')):
     d=np.load(data/f'stack-{i}.npz')
     x=np.stack([d['x'],d['y']])@d['R'].T
     output[name]=dict(n=len(x[0]),k=len(x[0])//8,m=100,h=.00125,f=d['f'].tolist(),p=code(x),
-        uv=np.round(x[0,:,:2],5).tolist(),pressure=[],spacing=float(d['spacing']))
+        uv=np.round(x[0,:,:2],5).tolist(),spacing=float(d['spacing']))
 raw=json.dumps(output,separators=(',',':'),allow_nan=False)
 (root.parent/'docs'/'traces.js').write_text('const recordings = '+raw+';\n')

@@ -1,12 +1,12 @@
 # Contact from Transported Exterior Moments
 
-[Interactive exhibit](https://falseywinchnet.github.io/cont-exterior-moments/) · [Read the paper](docs/paper.pdf) · [Inspect the missed crossing](https://falseywinchnet.github.io/cont-exterior-moments/#failure)
+[Research page](https://falseywinchnet.github.io/cont-exterior-moments/) · [Read the paper](docs/paper.pdf) · [Inspect the missed crossing](https://falseywinchnet.github.io/cont-exterior-moments/#failure)
 
-An approaching fold can have zero mean velocity. Which measurements still tell the two ends to push apart?
+Continual Observable Node Transport (CONT) is a numerical method for computing contact and self-contact in deformable triangle meshes. This implementation advances the positions and velocities of an elastic shell using a single pressure evaluation per time step. A field of polarized exterior moments encodes the deformation. Its transpose returns pressure to the original material vertices, without forming a list of interacting primitives.
 
-This is the exterior-moment experiment in Continual Observable Node Transport (CONT), with a C++20 CPU step, independent reference calculations, saved trajectories and a 16-page technical preprint. The exhibit shows six of the recorded motions. The source of each figure and each test is included.
+The repository accompanies a technical preprint. It contains the C++20 integrator, independently implemented geometric tests, saved motion sequences, numerical evidence and the complete LaTeX source.
 
-The output is an updated material state. The mechanical call accepts no spatial partners and returns no closest-pair list. It computes four spatial fields and returns their variations to the labeled material. A separate audit can prove some trajectories safe or demonstrate a crossing. Five of the 128 tested self-contact runs pierced at the primary step. Replaying the same duration with 84 and 168 steps instead of 42 certified 126 of 128 runs each time. Two different failures appeared at the finest setting. This is an experimental material operator.
+The work bound controls the energy of the pressure impulse. Geometric separation requires an independent argument. An audit of the output trajectories certified 384 of 384 single-flight panel strikes and 123 of 128 strip trajectories over 42 steps. In the other five runs an edge pierced a face. At both 84 and 168 steps over the same interval the audit certified 126 of 128 strips, with two new failures at the finest step size.
 
 ## Quick start
 
@@ -30,7 +30,7 @@ ctest --test-dir build/cmake --output-on-failure
 
 The CMake library can also be passed to `engine.load(path)`. The shell build names a macOS or Linux shared library `build/libthin.so`. Only macOS arm64 was exercised here.
 
-## What to call
+## Mechanical interface
 
 [The header](native/thin.h) specifies the buffers, limits and return status. [The Python binding](engine.py) wraps their lifetime. Construct a plan with rest coordinates, positive vertex masses and consistently oriented material faces. The binding obtains unique edges and the oriented free boundary from those faces. Rebuild this incidence after a cut. Positions and rates are contiguous arrays of doubles with three columns.
 
@@ -55,7 +55,16 @@ print(receipt.record())
 
 ## Reproduction
 
-The static site lives in [docs](docs/). Run `python3 -B show/export.py` to rebuild the replay data from the saved coordinates. The default paper build writes `article/cont.pdf`. Copy that file to `docs/paper.pdf` to update the exhibit. No network library is required to run the replays.
+The static site lives in [docs](docs/). The recorded trajectories supply both the replay data and the orthographic views in Figure 1. The following commands rebuild the article and the research page from the stored results.
+
+~~~sh
+sh article/build.sh
+cp article/cont.pdf docs/paper.pdf
+python3 -B show/export.py
+python3 -B show/plate.py
+~~~
+
+Open `docs/index.html` directly or serve the directory over HTTP. The page and its replays work offline.
 
 The archive includes the original [measurements](evidence/), the [diagnostic recordings](show/data/) and [test logs](evidence/tests/). Running the full reproduction replaces measurements and recordings under the extraction. Use a separate copy if you want to retain the originals.
 

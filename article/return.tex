@@ -2,12 +2,12 @@
 \label{sec:return}
 
 \subsection{Splitting an observation, keeping its inertia}
-With half the lattice pitch an edge may be read twice as often.
-It would be a strange edge if it thereby became twice as heavy.
-We therefore split the mass of a corner between its readings
-before computing any impulse. This order of operations gives
-an exact test of the construction. Repeating a single resolved
-load must leave its velocity change unaltered.
+A refinement of the measurement lattice changes the number
+of occurrences of each edge. Assigning the full mass to
+each occurrence would make the apparent inertia depend on
+this refinement. We partition the corner masses before
+calculating the impulse. Under this convention, repeating a
+single resolved load leaves the velocity change unaltered.
 
 Let $\A$ be the addresses
 with a nonzero load. In this section all other addresses have zero
@@ -54,10 +54,9 @@ is $\norm{a-b}^2/4$. Equation~\eqref{eq:variance} is the same
 account for an arbitrary set of readings. An elastic reflection
 $I-2R$ loses twice its right side in kinetic energy.
 
-One could now ask the different pressures to agree on a velocity.
-A narrower question has a closed answer. Given one direction of
-motion $y$ that we wish to return in full, what is the smallest
-increase of $R$ that suffices?
+We seek a positive correction to $R$ that restores the
+response on one specified direction $y$. The least such
+correction in the positive order has rank at most one.
 
 \begin{thm}[Completion of one measured direction]
 \label{thm:complete}

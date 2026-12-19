@@ -6,7 +6,7 @@
   const view=el('view'),hole=el('hole'),stack=el('stack'),detail=el('detail');
   const data=recordings;
   const defaults={
-    return:[-.51,.46,12], impact:[.39,.31,13], closing:[-.44,.59,12],
+    return:[-.51,.46,12], impact:[.41,.334,44], closing:[-.44,.59,12],
     window:[.48,.31,15],stack:[-.24,.143,100],failure:[.12,.18,38]
   };
   const probe=document.createElement('canvas');
@@ -148,6 +148,10 @@
       ctx.fillStyle=css(theme[1]);ctx.fillText(label,x-44*scale,y-44*scale);
     }
   }
+  function formatReading(v){
+    if(v===0)return '0';
+    return Math.abs(v)<1.e-4?v.toExponential(3):String(Number(v.toPrecision(6)));
+  }
   function draw(){
     if(!mesh||!buf)return;
     const w=canvas.width,h=canvas.height;
@@ -177,17 +181,23 @@
       const failing=scene==='failure';
       el('result').textContent=failing?(index===38?'First piercing · face 10–21–20':index<38?'First piercing at step 38':'After the piercing'):
         kind==='aperture'?'Free passage':kind==='intact'?'Patch rebounds':'Separation certified';
-      let metric='First pressure · '+mesh.pressure[0];
-      if(mesh.pressure.includes(index))metric='Impulse · peak Δv '+mesh.jump[index].toFixed(3);
+      let metric='Mechanical energy '+formatReading(mesh.energy[index]);
       if(scene==='window'){
         const a=raw.slice(mesh.k);
         const z=a.reduce((sum,p)=>sum+p[2],0)/a.length;
         metric='Patch height '+(z>0?'+':'')+z.toFixed(3);
       }
-      if(closeUp())metric='Rim detail · steps 30–42';
+      if(closeUp())metric='Rim section, steps 30–42';
       el('measure').textContent=metric;
     }
     el('result').toggleAttribute('data-error',scene==='failure'||kind==='fixed');
+    const stackMode=scene==='stack';
+    el('k1').textContent=stackMode?'Layers':'Active pressure coordinates';
+    el('k2').textContent=stackMode?'Initial gap':'Pulse energy loss';
+    el('k3').textContent=stackMode?'Display depth':'Peak velocity change';
+    el('v1').textContent=stackMode?'8':index===0?'—':mesh.calls[index];
+    el('v2').textContent=stackMode?mesh.spacing:index===0?'—':formatReading(mesh.loss[index]);
+    el('v3').textContent=stackMode?'×20':index===0?'—':formatReading(mesh.jump[index]);
     range.value=String(index);
     range.setAttribute('aria-valuetext',el('index').textContent);
   }
@@ -210,17 +220,21 @@
     el('detail-label').hidden=scene!=='failure';
     kind=scene==='window'?hole.value:scene==='stack'?stack.value:scene;
     mesh=data[kind];unpack(mesh);
-    const text={
-      closing:'The two colors follow the free edges of a single strip. At step 34 the first pulse changes their motion.',
-      return:'A narrow band joins the two arms. Both arms retain their material labels as the gap closes and opens.',
-      impact:'The two panels have different triangulations. A pulse changes their normal momentum.',
-      intact:'Follow the orange patch as it strikes the intact sheet. Switch the membrane to Open at the same step.',
-      aperture:'The patch travels through the opening. Its initial motion is the same as in the intact experiment.',
-      failure:'The marker at step 38 locates the first piercing. Compare step 37, then switch to Whole roll to see the surrounding fold.',
-      scaled:'The view magnifies the depth by a factor of 20. The moving sheets preserve their order when the normal spacing follows their motion.',
-      fixed:'With fixed spacing, the two approaching layers exchange places. Their signed gap becomes negative.'
+    const descriptions={
+      closing:['Self-contact of a rolled strip','The two free rims approach under the prescribed initial velocity. Color indexes the material coordinate.'],
+      return:['Self-contact of a folded strip','The arms of a single connected strip rotate about a narrow joining band. The first active pressure occurs at step 19.'],
+      impact:['Inter-surface contact','Two panels have distinct triangulations and opposing normal velocities. Pressure first acts on step 37. The three states in Figure 1 are steps 0, 44 and 96.'],
+      intact:['Intact membrane','The patch rebounds from a stationary membrane. The initial motion of the patch is identical in the open and intact tests.'],
+      aperture:['Membrane with an opening','Removing four central cells changes the boundary of the membrane. The patch crosses the aperture with no pressure response.'],
+      failure:['Loss of embedding','Edge 11–12 penetrates the interior of face 10–21–20 at step 38. The marker shows the intersection of the recorded primitives.'],
+      scaled:['Adaptive normal spacing','The normal pitch is set by the dispersion of face normals and the range of the predicted motion.'],
+      fixed:['Fixed normal spacing','The aggregate signed reading misses the overtaking of the two moving layers. The remaining six layers are stationary.']
     };
-    el('note').textContent=text[kind];
+    document.getElementById('figure-title').textContent=descriptions[kind][0];
+    el('note').textContent=descriptions[kind][1];
+    el('size').textContent=mesh.n+' / '+mesh.f.length;
+    const filename=scene==='stack'?'stack-'+(kind==='scaled'?1:0):kind;
+    el('data').href='https://github.com/falseywinchnet/cont-exterior-moments/blob/main/show/data/'+filename+'.npz';
     el('gesture').hidden=closeUp();canvas.style.cursor=closeUp()?'default':'';
     range.min=closeUp()?'30':'0';
     canvas.setAttribute('aria-label',closeUp()?'Close-up of the two rims from step 30 to 42. Edge 11–12 pierces triangle 10–21–20 at step 38.':'Three-dimensional material replay. Drag to rotate the view.');
@@ -233,10 +247,12 @@
   }
   function route(){
     const key=location.hash.slice(1);
-    if(key==='failure'){
-      pick.value='failure';
+    if(key==='failure'||key==='impact'){
+      pick.value=key;
       detail.value='detail';
-      choose(38);
+      view.value='angle';
+      choose(key==='failure'?38:44);
+      persist();
       el('time').focus({preventScroll:true});
       root.scrollIntoView({block:'center'});
     }
@@ -257,7 +273,7 @@
   });
   range.addEventListener('input',()=>{stop();fromStart=false;index=+range.value;draw()});
   range.addEventListener('change',persist);
-  pick.addEventListener('change',()=>{view.value='angle';choose();persist();if(location.hash==='#failure'&&scene!=='failure')history.replaceState(null,'','#replay')});
+  pick.addEventListener('change',()=>{view.value='angle';choose();persist();if(['#impact','#failure'].includes(location.hash)&&location.hash!=='#'+scene)history.replaceState(null,'','#experiments')});
   view.addEventListener('change',()=>{camera();persist()});
   for(const selector of [hole,detail,stack])selector.addEventListener('change',()=>{
     const first=fromStart;choose(index);fromStart=first;persist();
@@ -274,12 +290,14 @@
   });
   canvas.addEventListener('pointerup',()=>{if(pointer){pointer=null;persist()}});
   canvas.addEventListener('pointercancel',()=>{pointer=null});
-  document.querySelector('a[href="#failure"]').addEventListener('click',e=>{
-    if(location.hash==='#failure'){e.preventDefault();route()}
-  });
+  for(const anchor of document.querySelectorAll('a[href="#failure"],a[href="#impact"]')){
+    anchor.addEventListener('click',e=>{
+      if(location.hash===anchor.hash){e.preventDefault();route()}
+    });
+  }
   window.addEventListener('hashchange',route);
   new ResizeObserver(setup).observe(canvas);
 
   window.matchMedia('(prefers-color-scheme:dark)').addEventListener('change',setup);
-  setup();choose();route();
+  setup();choose();route();persist();
 })();
